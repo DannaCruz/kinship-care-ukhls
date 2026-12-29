@@ -6,7 +6,24 @@ from types import SimpleNamespace
 import numpy as np, pandas as pd
 from scipy.special import expit, logit
 
-def load_data(cohort, design, fit, recipient):
+def link_parents(d,require_care=True,cohort=None):
+    # A partner must have a record in the same wave and point back to the respondent.
+    # Main restriction is symmetric. In the availability-only check the partner
+    # need not have a classified care record, but must belong to the balanced cohort.
+    partner=d if require_care else cohort
+    fields=['pidp','ppid','wave','hidp','parent_presence','design_psu','design_strata']
+    rhs=partner[fields].rename(columns={k:'other_'+k for k in fields if k!='wave'})
+    out=d.merge(rhs,left_on=['ppid','wave'],right_on=['other_pidp','wave'],how='left',
+                sort=False,validate='many_to_one')
+    assert np.array_equal(out.pidp,d.pidp)
+    paired=out.other_pidp.notna()
+    assert (out.loc[paired,'other_ppid']==out.loc[paired,'pidp']).all()
+    for key in ['hidp','design_strata','design_psu']:
+        assert (out.loc[paired,key]==out.loc[paired,'other_'+key]).all(),key
+    assert (out.loc[~paired & out.group.eq('no_linked_partner'),'ppid']==-8).all()
+    return out
+
+def load_data(cohort, design, fit, recipient, domain='full'):
     a=SimpleNamespace(cohort=cohort,design=design,fit=fit,recipient=recipient)
     d=pd.read_pickle(a.cohort).sort_values(['pidp','wave']).copy();c=d[['siblings','children','grandchildren']].to_numpy(float);S=c.sum(1);prop=np.divide(c,S[:,None],out=np.zeros_like(c),where=S[:,None]>0);d['log_size']=np.log1p(S);d['zero_kin']=(S==0).astype(float);d['desc_fraction']=prop[:,1:].sum(1);d['entropy']=-(np.where(prop>0,prop*np.log(np.maximum(prop,1e-300)),0)).sum(1)
     for k in range(3):d['p'+str(k)]=prop[:,k]
@@ -28,6 +45,25 @@ def load_data(cohort, design, fit, recipient):
     d=d[(d.wave>=5)&eligible].copy();y=((d.aidxhh==1)&d[['aidhu1','aidhu2']].eq(target).any(axis=1)).to_numpy(float)
     X=np.column_stack([np.ones(len(d)),d[names[1:]].to_numpy(float)]);w=d.weight.to_numpy(float);w=w/w.mean();N,P=X.shape
     idx=np.array([lookup[x] for x in zip(d.design_strata,d.design_psu)])
+    if domain in ('own','either'):
+        paired=link_parents(d)
+        keep=(paired.other_pidp.notna() | paired.group.eq('no_linked_partner')).to_numpy()
+        d=paired.loc[keep].copy()
+        X=X[keep].copy();y=y[keep];idx=idx[keep];w=w[keep];w=w/w.mean();N=len(y)
+        if domain=='either':
+            X[:,names.index('parent_presence')]=np.maximum(d.parent_presence,d.other_parent_presence.fillna(0))
+    if recipient=='any' or domain!='full':
+        # Use the parent fit only as a column template. Re-estimate the unpenalised
+        # logit start and covariance on the selected records.
+        if recipient=='any': y=d.aidxhh.eq(1).to_numpy(float)
+        b=np.zeros(P); b[0]=logit(np.average(y,weights=w))
+        for step in range(40):
+            q=expit(X@b)
+            score=X.T@(w*(y-q))
+            if np.max(np.abs(score)) < 1e-6: break
+            b+=np.linalg.solve(X.T@((w*q*(1-q))[:,None]*X),score)
+        _,V=design_matrices(dict(X=X,y=y,w=w,idx=idx,fullframe=fullframe,
+                                 stratum_indices=stratum_indices),b)
     score=X.T@(w*(y-expit(X@b)))
     assert np.max(np.abs(score))<1e-3
     return dict(d=d,X=X,y=y,w=w,names=names,b=b,V=V,fit=fit,idx=idx,fullframe=fullframe,stratum_indices=stratum_indices)

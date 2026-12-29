@@ -1,54 +1,40 @@
-# Kinship beyond the household and the relational destinations of care
+# Whose parents count?
 
-**United Kingdom, 2011–2023**  
-Danna Cruz-Reyes and Juan Sosa  
-Departamento de Estadística, Facultad de Ciencias, Universidad Nacional de Colombia – Sede Bogotá, Bogotá D.C., Colombia.
+**Partnership, kin availability and care beyond the household in the United Kingdom, 2011–2023**
 
-Corresponding author: Danna Cruz-Reyes, dlcruzr@unal.edu.co. Juan Sosa: jcsosam@unal.edu.co.
+Danna Cruz-Reyes and Juan Sosa · Universidad Nacional de Colombia, Sede Bogotá
 
-Research manuscript and replication materials prepared for the Demographic Research special collection *Kinship Demography: Structures, Dynamics, and Inequalities*. This is a public author-review repository, not an accepted or published article. The authors reported no funding for this analysis and no competing interests.
+Research article in preparation for the *Demographic Research* collection on kinship demography. This is an unpublished working version for author review.
 
-## Read the article
+[Read the manuscript](artifacts/manuscript.pdf) · [Anonymous manuscript](artifacts/manuscript_anonymous.pdf) · [Download LaTeX](artifacts/overleaf.zip) · [Import a copy into Overleaf](https://www.overleaf.com/docs?snip_uri=https%3A%2F%2Fraw.githubusercontent.com%2FDannaCruz%2Fkinship-care-ukhls%2Fmain%2Fartifacts%2Foverleaf.zip)
 
-- [Manuscript PDF](artifacts/manuscript.pdf)
-- [Anonymised manuscript PDF](artifacts/manuscript_anonymous.pdf)
-- [LaTeX source](manuscript/main.tex)
-- [Data access and variable definitions](DATA_ACCESS.md)
-- [Reproduction instructions](REPRODUCIBILITY.md)
+## What the comparison measures
 
-The primary recipient models use weighted Bernoulli pseudo-posteriors fitted with NUTS and an asymptotic stratified-PSU covariance adjustment. The earlier Gaussian-summary analyses are retained as benchmarks. Non-residential kinship trajectories use a separate multivariate Bayesian dynamic model.
+Understanding Society records help to parents and parents-in-law in a single category. We compare an indicator for respondents’ own parents living elsewhere with an indicator that also uses a co-resident partner’s report where available. We retain the same 41,839 interviews under both rules. The gap is defined as reporting among those without a linked co-resident partner minus reporting among those with a different-sex partner.
 
-In the retained cohort, people without a linked co-residential partner have lower adjusted odds of parental/in-law care and higher odds of friend/neighbour care than those in different-sex partnerships. Same-sex partnership comparisons remain imprecise. These are associations; the data do not identify all LGBTQ+ identities, chosen family, unmet care needs or causal substitution.
+| Standardised difference per 1,000 interviews | Respondent only | Either partner | Paired change and 95% confidence interval |
+|---|---:|---:|---:|
+| Parent or parent-in-law | −13.6 | +7.3 | +20.8 [18.8, 22.8] |
+| Friend or neighbour | +13.8 | +12.8 | −1.0 [−1.9, −0.1] |
+| Any care elsewhere | +5.3 | +22.5 | +17.2 [15.2, 19.2] |
 
-## Repository contents
+Changes use unrounded estimates. The 95% interval for the expanded parental gap is −0.8 to 15.3. The analysis documents sensitivity to measurement. It cannot establish a causal effect of partnership, identify the actual recipient, or use recorded sex composition to classify sexual identity. Same-sex partnership contrasts in the full sample have substantial uncertainty.
 
-- `manuscript/`: article text, bibliography, figures, tables, aggregate kinship and benchmark results, original preparation/analysis scripts.
-- `bernoulli/`: direct-response care-model code, aggregate results, prior sensitivity and regularised bootstrap checks.
-- `artifacts/`: compiled article versions.
-- `docs/`: methodological notes and version history.
-- `scripts/`: build and verification utilities.
+![Paired survey contrasts](manuscript/figures/gaps.png)
 
-No source microdata, respondent identifiers, local analytical cohorts, raw questionnaires or confidential credentials are included. Intermediate data and chains belong in a separate execution directory and are ignored by Git.
+## Replication
 
-## Build without access to microdata
+[Data and variable definitions](DATA_ACCESS.md) · [Reproduction instructions](REPRODUCIBILITY.md) · [Revision history](docs/VERSION_HISTORY.md)
 
-Install the plotting dependencies recorded under `bernoulli/code/requirements.txt` and a TeX distribution with pdfLaTeX, BibTeX and latexmk. From the repository root:
+The dynamic model describes six waves of non-resident kinship. The nine weighted Bernoulli models use a common definition of care eligibility and an asymptotic design adjustment. Paired design-based margins incorporate covariance across specifications. The historical Gaussian analyses and exploratory figures remain for reference. The current article uses the exhibits generated by manuscript/code/submission.py.
 
-```sh
-python manuscript/code/figures_tables.py
-python manuscript/code/final_figures.py
-python scripts/build.py
-python scripts/verify.py
-```
+From the repository root with Python dependencies and TeX Live installed, run the following commands.
 
-This rebuilds the article from the saved aggregate outputs. It does not rerun the source-data analysis. For full reproduction using an authorised copy of UK Data Service SN6614, see `REPRODUCIBILITY.md`.
+    python manuscript/code/submission.py
+    python scripts/check_results.py
+    python scripts/build.py
+    python scripts/verify.py
 
-## Data and citation
+In Overleaf, use main.tex for the author copy or anonymous.tex for the anonymous review copy. The source archive includes author details. Keep it separate from anonymous review materials.
 
-University of Essex, Institute for Social and Economic Research (2026). *Understanding Society: Waves 1–16, 2009–2025 and Harmonised BHPS: Waves 1–18, 1991–2009*. 22nd edition. UK Data Service, SN6614. DOI: [10.5255/UKDA-SN-6614-23](https://doi.org/10.5255/UKDA-SN-6614-23).
-
-Please cite the data independently of this repository. `CITATION.cff` describes this manuscript/code version; it has no publication DOI. No software or manuscript reuse licence has yet been selected by the authors. The third-party `DemRes.bst` retains its embedded provenance.
-
-## Computational assistance and scope
-
-OpenAI Codex assisted code development/execution, literature searches, drafting, LaTeX preparation and plotting code. Figures derive from numerical outputs. Author review and responsibility remain essential. Numerical convergence and the reported sensitivity checks are not proof of small-sample coverage, forecasting validity or causal identification.
+The repository contains aggregate outputs and code. Individual and household data are available separately from the [UK Data Service, study 6614](https://doi.org/10.5255/UKDA-SN-6614-23) subject to licensing. The authors must review the manuscript, analysis and disclosures before submission.

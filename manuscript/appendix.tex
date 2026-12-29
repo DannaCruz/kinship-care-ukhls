@@ -1,5 +1,5 @@
 \section{Aggregate dynamic specification}\label{app:dynamic}
-Let $g$ denote one of three partnership groups, $t$ one of six waves, and $k$ one of four outcomes. The direct age-standardised estimates are transformed using the logit for parental presence and $\log(1+y)$ for counts. Their stacked vector $\widehat z$ has dimension 72. The design covariance $V$ is estimated with 1,500 stratified Rao--Wu rescaled bootstrap replicates, sharing PSU multipliers across waves, groups, and outcomes. In a stratum with $n_h$ PSUs, replicate counts follow a multinomial distribution with $n_h-1$ draws and equal probabilities; multipliers are the counts times $n_h/(n_h-1)$. The full available design frame retains PSUs with no contribution to the analytic cohort. A ridge of $10^{-6}$ times the median covariance diagonal is added for numerical stability.
+Let $g$ denote one of three partnership groups, $t$ one of six waves, and $k$ one of four outcomes. The direct age-standardised estimates are transformed using the logit for parental presence and $\log(1+y)$ for counts. Their stacked vector $\widehat z$ has dimension 72. The design covariance $V$ is estimated with 1,500 stratified Rao--Wu rescaled bootstrap replicates \citep{raowu1988}, sharing PSU multipliers across waves, groups, and outcomes. In a stratum with $n_h$ PSUs, replicate counts follow a multinomial distribution with $n_h-1$ draws and equal probabilities. The multipliers are the counts times $n_h/(n_h-1)$. The full available design frame retains PSUs with no contribution to the analytic cohort. A ridge of $10^{-6}$ times the median covariance diagonal is added for numerical stability.
 
 Latent states satisfy
 \begin{align}
@@ -12,7 +12,7 @@ The parental component of $\alpha$ has prior $N(0,1.5^2)$ and the three count co
 \begin{equation}
 A=\frac{0.95M}{\sqrt{1+\sum_{jk}M_{jk}^2}}.
 \end{equation}
-This contraction implies spectral radius less than 0.95. It is a modelling restriction, not an empirical demonstration of stationary kinship dynamics.
+The spectral radius is constrained to be less than 0.95 by construction.
 
 The expected reported values are
 \begin{equation}
@@ -21,53 +21,65 @@ The expected reported values are
 \end{equation}
 The observation mean is $h_1(\eta)=\eta_1$ for parental presence and
 $h_k(\eta)=\log[1+20\operatorname{logit}^{-1}(\eta_k)]$ for counts. Thus
-$\widehat z\mid\eta\sim N_{72}(h(\eta),V)$. The model concerns means of capped reported counts, not a distribution of individual kin counts. In particular, it cannot identify the proportion of individuals with no relatives from its positive mean predictions.
+$\widehat z\mid\eta\sim N_{72}(h(\eta),V)$. The model estimates means of capped reported counts. In particular, it cannot identify the proportion of individuals with no relatives from its positive mean predictions.
 
-Four NUTS chains each used 1,500 warmup and 1,500 retained draws, with non-centred innovations and target acceptance 0.98. The final bounded model had no divergent transitions, maximum $\widehat R=1.0031$, and minimum bulk effective sample size 1,929. These diagnostics concern computation. They do not establish forecast calibration or correct substantive specification. Subtotal, composition, entropy, and total-variation indicators were calculated draw by draw from the three count means; parental presence was not included in their denominator.
+Four No-U-Turn Sampler (NUTS) chains each used 1,500 warmup and 1,500 retained draws, with non-centred innovations and target acceptance 0.98. The final bounded model had no divergent transitions, maximum $\widehat R=1.0031$, and minimum bulk effective sample size 1,929. These diagnostics concern computation. They do not establish forecast calibration or correct substantive specification. Subtotal, composition, entropy, and total-variation indicators were calculated draw by draw from the three count means. Parental presence was excluded in their denominator.
 
-A retrospective check fitted only waves 3--11 and assessed wave 13 with conditional sampling errors derived from the full design covariance. Eight of 12 estimates fell within nominal 90\% intervals. The check conditions on future cohort membership and final-wave weights and is therefore not an independent forecasting validation. A sensitivity with an unbounded count link produced similar posterior medians, but changed priors as well as the link and does not isolate either component.
+A retrospective check fitted only waves 3--11 and assessed wave 13 with conditional sampling errors derived from the full design covariance. Eight of 12 estimates fell within nominal 90\% intervals. The check conditions on future cohort membership and final-wave weights and is therefore not an independent forecasting validation.
 
-\section{Care-model covariance and zero-subtotal states}\label{app:covariance}
-Let $u_{hj}$ be the sum of weighted logistic scores over all observations in PSU $j$ of stratum $h$, and $H$ the observed weighted information matrix. With $n_h$ PSUs per stratum, the covariance estimator is
+\input{tables/structure}
+\FloatBarrier
+
+\section{Care model and design adjustment}\label{app:covariance}
+
+The working likelihood is proportional to
 \begin{equation}
-\widehat V=H^{-1}\left\{\sum_h\frac{n_h}{n_h-1}\sum_{j=1}^{n_h}
-(u_{hj}-\bar u_h)(u_{hj}-\bar u_h)^{\mathsf T}\right\}H^{-1}.
+ \prod_i \{\pi_i^{y_i}(1-\pi_i)^{1-y_i}\}^{w_i},\qquad
+ \pi_i=\operatorname{logit}^{-1}(x_i^\mathsf{T}b).
 \end{equation}
-PSUs outside the analytic domain contribute zero scores but remain in stratum centring. The available frame has no singleton strata. Because all observations of a respondent share a PSU, this aggregation preserves their contribution to dependence. It does not model a person-level random effect.
+We normalise the longitudinal weights to sum to the number of interviews in each analysis. The 20 coefficients include an intercept with prior $N(\operatorname{logit}(0.12),2^2)$, four age terms with independent $N(0,2.5^2)$ priors and other slopes with independent $N(0,1.5^2)$ priors. The restricted cubic spline has knots at ages 20, 35, 50, 65 and 85. Its linear component is $(\mathrm{age}-50)/10$. The replication code specifies the scaling of the three nonlinear components. The wave reference is wave 5.
 
-When the current subtotal is zero, descendant share and entropy are set to zero as coding placeholders and accompanied by the current-zero indicator. Compositional change is nonzero only within the both-positive domain, with previous-zero and both-positive flags included in the full model. Together with the intercept and current-zero flag, these distinguish the four possible positivity states. Coefficients on individual flags should not be interpreted by holding impossible combinations of flags fixed.
+The current-zero, previous-zero and both-positive indicators distinguish all four possible subtotal states. We assign zero placeholders to share and entropy when the current subtotal is zero and to change when either subtotal is zero. The indicators allow separate intercepts for those states. Table~\ref{tab:indicators} gives selected associations on interpretable scales.
 
+\input{tables/indicators}
 
-\section{Gaussian-summary benchmarks and outcome sensitivities}\label{app:benchmarks}
-
-The initial any-care analysis used 59,975 observations. Weighted logistic coefficients $\widehat b$ and their stratified-PSU covariance $\widehat V$ were combined with the same normal priors as the response-level models. Conditional on $\widehat V$, the Gaussian-summary approximation gives
+For stratum $h$ with $n_h$ PSUs, let $u_{hj}$ be the sum of weighted logistic scores in PSU $j$. Let $H$ be the observed weighted likelihood information at the raw pseudo-posterior mean $\bar b$. We compute
 \begin{equation}
-C=(\widehat V^{-1}+P_0^{-1})^{-1},\qquad
-m=C(\widehat V^{-1}\widehat b+P_0^{-1}m_0).
+ J=\sum_h\frac{n_h}{n_h-1}\sum_j
+ (u_{hj}-\bar u_h)(u_{hj}-\bar u_h)^{\mathsf T},\qquad
+ V_b=H^{-1}JH^{-1}.
 \end{equation}
-This is distinct from sampling the weighted Bernoulli pseudo-posterior and subsequently adjusting its draws. Tables~\ref{tab:care} and \ref{tab:sensitivity} retain the any-care results as benchmarks; they are not additional Bernoulli NUTS fits.
+Units outside the domain contribute zero scores and remain in the centring within strata. With upper triangular roots $R_2^\mathsf{T}R_2=H^{-1}$ and $R_1^\mathsf{T}R_1=V_b$, we transform each row draw to $\bar b+(b-\bar b)R_2^{-1}R_1$ \citep{williams2021}. The transformation maps the likelihood-based asymptotic covariance to the design-based one. It preserves the simulated mean. This is an approximation to design uncertainty. No person or couple random effect is estimated.
 
-\input{tables/care}
-\input{tables/sensitivity}
+Each of the nine models used four chains with 1,500 warm-up and 1,500 retained draws per chain, targeting acceptance of 0.95. No divergence occurred. Across raw and adjusted coefficient draws, maximum $\widehat R$ was below 1.004 and minimum tail effective sample size exceeded 3,500. We checked the likelihood gradient numerically and verified the covariance transformation algebraically in each fit.
 
-The earlier recipient-specific procedure also examined three changes to the primary domain or outcome: at most two recipients with classified relationships (59,298 observations), only the first recipient's relationship within the original eligible domain, and exclusion of the wave-3-to-5 kinship transition. Table~\ref{tab:recipients-sensitivity} reports these Gaussian-summary results. The first restriction changes the target population, the second changes the outcome, and the third changes the observation period. They address selected measurement choices rather than all selection or missing-data assumptions.
-\input{tables/recipients_sensitivity}
+For the two recipient outcomes we changed both partnership prior standard deviations to 0.5 or 3 by importance reweighting the full-sample chains. We recomputed the design adjustment at the reweighted mean. Effective weight sample sizes exceeded 5,600 of 6,000. Under every prior the interval for the same-sex contrast included one (Table~\ref{tab:priors}).
 
-\section{Response-model diagnostics and sensitivity}
+\input{tables/priors}
 
-Table~\ref{tab:nutsdiagnostics} summarises both raw and transformed Bernoulli samples. The model-specific computational transformation whitens coefficients around the penalised mode. The likelihood gradient was checked against finite differences in all 20 sampling coordinates; maximum discrepancies were below $1.3\times10^{-8}$. At the earlier fitted coefficients, recalculated design covariances matched the previous implementation within numerical tolerance. The identity $A^{\mathsf T}H^{-1}A=V$, where $A=R_2^{-1}R_1$, was also verified. These are implementation checks, not sampling-coverage results.
-\input{tables/nuts_diagnostics}
-\input{tables/nuts_priors}
+We also refitted the penalised modes in 1,000 rescaled survey bootstrap replicates per recipient. The central 95\% ranges of the same-sex odds ratios were 0.61 to 1.77 for parents or in-laws and 0.42 to 2.03 for friends or neighbours. One friend or neighbour replicate contained no such events in the same-sex group. Regularisation kept that fit finite and we retained it. Convergence and prior stability cannot compensate for limited information about this group.
+\FloatBarrier
 
-The prior comparison changes only the two partnership-coefficient standard deviations. It uses exact density ratios on the raw chains, not additional MCMC fits. The design adjustment is recalculated at the reweighted mean. Weight effective sample size measures overlap between distributions and is not the MCMC effective sample size. All examined reweightings passed the stated overlap checks: weight ESS greater than half of 6,000 samples and Pareto $k<0.5$.
+\section{Uncertainty in the paired comparison}\label{app:checks}
 
-For the regularised bootstrap, a stratum containing $n_h$ PSUs generates multinomial counts with $n_h-1$ draws and equal probabilities. Counts are multiplied by $n_h/(n_h-1)$; whole-PSU multipliers preserve repeated observations. Record weights are renormalised to the original analytical record total. Each penalised optimisation uses Newton updates and a line search, stopping at a maximum absolute gradient below $10^{-5}$. All 2,000 fits met that criterion. The one friend/neighbour replicate without subgroup target events had a finite same-sex mode OR of 0.15. It remained in the bootstrap summaries.
-\input{tables/regularized_bootstrap}
+For each companion survey logit let $d_i$ denote the difference in fitted probabilities between groups $N$ and $D$ and $\bar d$ its weighted average. Let $G$ be the derivative of $\bar d$ with respect to the coefficient vector. The interview contribution for this margin, in probability units, is
+\begin{equation}
+ L_i=\frac{w_i(d_i-\bar d)}{\sum_\ell w_\ell}
+      + G^\mathsf{T} H^{-1} w_i x_i(y_i-\widehat\pi_i).
+\end{equation}
+Here $H$ is evaluated at the unpenalised estimate. The first term allows the empirical reference distribution to vary. We form $1{,}000(L_i^E-L_i^R)$ and use its PSU sums in the within-stratum variance formula for $J$. We similarly difference the paired contributions for the two recipient outcomes. Intervals are pointwise normal approximations. For descriptive proportions we use linearised logit-scale intervals back-transformed to probabilities.
 
-\section{Checks of the earlier normal approximation}
+As a computational check, we refitted both parental logits in each of 1,000 shared Rao--Wu resamples. The central 95\% range for the change was 18.8 to 23.2 reports per 1,000, close to the linearised interval of 18.8 to 22.8. Table~\ref{tab:checks} varies the eligibility rules, age range, recipient definition and covariate specification.
 
-An additional 1,000 unpenalised bootstrap refits per outcome assessed the earlier normal approximation. All reached the numerical score tolerance, but one friend/neighbour replicate had no same-sex target events and therefore no finite unpenalised subgroup estimate. Its limiting OR of zero was retained for percentile calculations. The parental/in-law bootstrap standard deviation was 1.10 times its sandwich standard error. For friend/neighbour care the ratio was 1.26 among the 999 non-boundary replicates; this conditional value must not be interpreted as a standard deviation for a distribution containing an infinite coefficient. The same-sex percentile intervals were 0.60--1.77 and 0.37--2.09, respectively.
+\input{tables/checks}
 
-An illustrative simulation for the Gaussian-summary procedure generated 200 datasets per outcome and true same-sex OR of 1 or 1.5. Covariates, weights, eligibility and design identifiers were fixed; other coefficients used the original weighted estimates. Binary responses were formed by thresholding Gaussian latent variables at $\Phi^{-1}\{\operatorname{logit}^{-1}(X\beta)\}$. Latent variance components were chosen as 0.05 for PSU, 0.30 for person and 0.65 for observation noise, preserving the logistic marginal mean. These dependence values were stress-scenario choices, not estimates from the data.
+\subsection{Selection into the matched sample}
 
-All 800 fits completed. Nominal 95\% same-sex interval coverage was 92.0\% in both parental/in-law scenarios and 95.5\% and 94.0\% in the friend/neighbour scenarios; the no-linked-partner coefficient ranged from 94.0\% to 96.0\%. Monte Carlo standard errors were approximately 1.4--1.9 percentage points. This conditional exercise does not recreate attrition, missing-recipient classification or a fresh population sample. It does not establish real-world coverage and does not validate the new design-adjusted Bernoulli procedure. No causal or out-of-sample predictive claim is made for either care model.
+To assess selection on measured characteristics, we calibrated the matched partnered interviews to all 41,870 partnered interviews. We formed 20 cells by age (under 40, 40--49, 50--59, 60--69 and 70 or older), recorded sex and the respondent's parental indicator. In each cell we multiplied the original weights of matched respondents by the ratio of the total partnered weight to the matched weight. We retained the original weights of respondents without a linked partner. The smallest matched cell contained 41 interviews and the largest multiplier was 6.39.
+
+We recomputed the multipliers and fitted both parental regressions in each of 1,000 shared resamples. The resulting standardised gaps were $-14.0$ and $+7.7$ per 1,000. Extending these estimates to all partnered interviews would require that the measured cells adequately capture selection into a match. Differences in partners' health, relationship duration and care obligations could still matter.
+
+\subsection{A common reference distribution at midlife}
+
+For direct standardisation we restricted the paired comparison to the two groups being contrasted at ages 40--69 (26,091 interviews). For each rule we used 24 cells defined by five-year age group, recorded sex and parental presence. We applied the weighted cell distribution of group $N$, which is unchanged across rules, to the observed cell rates of group $D$. All sample cells contained at least ten interviews. One resample had an empty cell, leaving 999 for the percentile intervals. The parental gap moved from $-25.7$ to $+5.7$ per 1,000 and the friend or neighbour gap from $+15.6$ to $+13.2$. The target, age range and covariates differ from those in the all-age regression comparison.
+\FloatBarrier

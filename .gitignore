@@ -31,3 +31,6 @@ __pycache__/
 *.fls
 *.fdb_latexmk
 *.synctex.gz
+
+# Reviewed, manuscript-only Overleaf export
+!artifacts/overleaf.zip

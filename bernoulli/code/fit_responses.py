@@ -61,13 +61,14 @@ def diagnostics(idata,var):
 def main():
     ap=argparse.ArgumentParser()
     for name in ['cohort','design','fit','output','scratch']:ap.add_argument('--'+name,required=True)
-    ap.add_argument('--recipient',choices=['parents','friends'],required=True)
+    ap.add_argument('--recipient',choices=['parents','friends','any'],required=True)
+    ap.add_argument('--domain',choices=['full','own','either'],default='full')
     ap.add_argument('--group-sd',type=float,default=1.5)
     ap.add_argument('--draws',type=int,default=1500);ap.add_argument('--tune',type=int,default=1500)
     ap.add_argument('--seed',type=int,default=20261230)
     a=ap.parse_args();O=Path(a.output);W=Path(a.scratch)
     O.mkdir(parents=True,exist_ok=True);W.mkdir(parents=True,exist_ok=True)
-    data=load_data(a.cohort,a.design,a.fit,a.recipient)
+    data=load_data(a.cohort,a.design,a.fit,a.recipient,a.domain)
     X,y,w,names=data['X'],data['y'],data['w'],data['names'];p=X.shape[1]
     H0,V0=design_matrices(data,data['b'])
     np.testing.assert_allclose(V0,data['V'],rtol=1e-5,atol=1e-7)
@@ -144,7 +145,7 @@ def main():
         values.append(np.array(probs));predictions[group]=np.quantile(probs,[.025,.5,.975]).tolist()
     predictions['same_minus_different']=np.quantile(values[1]-values[0],[.025,.5,.975]).tolist()
     same=dd.group.eq('same_sex').to_numpy()
-    result=dict(recipient=a.recipient,group_prior_sd=a.group_sd,n=len(y),people=int(dd.pidp.nunique()),
+    result=dict(domain=a.domain,recipient=a.recipient,group_prior_sd=a.group_sd,n=len(y),people=int(dd.pidp.nunique()),
                 events=int(y.sum()),same_sex_records=int(same.sum()),same_sex_events=int(y[same].sum()),
                 same_sex_people=int(dd.loc[same,'pidp'].nunique()),same_sex_event_people=int(dd.loc[same&(y==1),'pidp'].nunique()),
                 same_sex_event_psus=int(len(np.unique(data['idx'][same&(y==1)]))),
@@ -154,6 +155,9 @@ def main():
                 elapsed_seconds=time.monotonic()-started,chains=4,draws_per_chain=a.draws,tune=a.tune,seed=a.seed,
                 design_effect={n:float(V[j,j]/Hi[j,j]) for j,n in enumerate(names)},
                 note='Weighted Bernoulli pseudo-posterior with asymptotic PSU/stratum covariance adjustment. No person random effects. Adjusted draws are not an exact generative posterior. Gaussian assumptions are not imposed on raw coefficient draws, but the design correction remains asymptotic.')
+    if a.domain!='full':
+        for field in ('same_sex_events','same_sex_event_people','same_sex_event_psus'):
+            result.pop(field,None)
     (O/'results.json').write_text(json.dumps(result,indent=2))
     print('DONE',a.recipient,a.group_sd,json.dumps(dg),flush=True)
 
