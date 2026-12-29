@@ -6,7 +6,7 @@ Departamento de Estadística, Facultad de Ciencias, Universidad Nacional de Colo
 
 Corresponding author: Danna Cruz-Reyes, dlcruzr@unal.edu.co. Juan Sosa: jcsosam@unal.edu.co.
 
-Research manuscript and replication materials prepared for the Demographic Research special collection *Kinship Demography: Structures, Dynamics, and Inequalities*. This is a private author-review repository, not an accepted or published article. The authors reported no funding for this analysis and no competing interests.
+Research manuscript and replication materials prepared for the Demographic Research special collection *Kinship Demography: Structures, Dynamics, and Inequalities*. This is a public author-review repository, not an accepted or published article. The authors reported no funding for this analysis and no competing interests.
 
 ## Read the article
 
