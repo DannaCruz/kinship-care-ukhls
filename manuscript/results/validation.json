@@ -1,0 +1,152 @@
+{
+  "coverage90": 0.6666666666666666,
+  "mae_transformed": 0.04762914698807496,
+  "persistence_mae_transformed": 0.039338560666892314,
+  "records": [
+    {
+      "group": 0,
+      "outcome": 0,
+      "observed_transformed": 0.5906956270772277,
+      "median_transformed": 0.585311996265149,
+      "lower90_transformed": 0.4871103718006992,
+      "upper90_transformed": 0.7047636951115492,
+      "covered90": true,
+      "absolute_error": 0.00538363081207871,
+      "persistence_error": 0.02912465688907495,
+      "interval_score90": 0.21765332331085002
+    },
+    {
+      "group": 0,
+      "outcome": 1,
+      "observed_transformed": 0.9693410135725558,
+      "median_transformed": 1.0228197246826727,
+      "lower90_transformed": 0.9767233263174269,
+      "upper90_transformed": 1.075592762391918,
+      "covered90": false,
+      "absolute_error": 0.05347871111011693,
+      "persistence_error": 0.030328626677182058,
+      "interval_score90": 0.24651569097191328
+    },
+    {
+      "group": 0,
+      "outcome": 2,
+      "observed_transformed": 0.5633819499171719,
+      "median_transformed": 0.5799989345187071,
+      "lower90_transformed": 0.5535021622582166,
+      "upper90_transformed": 0.6121643433390863,
+      "covered90": true,
+      "absolute_error": 0.016616984601535156,
+      "persistence_error": 0.00559016398119172,
+      "interval_score90": 0.058662181080869735
+    },
+    {
+      "group": 0,
+      "outcome": 3,
+      "observed_transformed": 0.614121716899225,
+      "median_transformed": 0.6524189054469107,
+      "lower90_transformed": 0.6150164458678121,
+      "upper90_transformed": 0.6976500905103121,
+      "covered90": false,
+      "absolute_error": 0.03829718854768571,
+      "persistence_error": 0.016521673720664154,
+      "interval_score90": 0.10052822401424222
+    },
+    {
+      "group": 1,
+      "outcome": 0,
+      "observed_transformed": 0.9026911667885401,
+      "median_transformed": 0.9599653867140348,
+      "lower90_transformed": 0.7369901752907262,
+      "upper90_transformed": 1.1778058718670061,
+      "covered90": true,
+      "absolute_error": 0.05727421992549464,
+      "persistence_error": 0.13712952097576125,
+      "interval_score90": 0.44081569657627995
+    },
+    {
+      "group": 1,
+      "outcome": 1,
+      "observed_transformed": 1.0036987029000666,
+      "median_transformed": 1.1082613338435725,
+      "lower90_transformed": 1.031915312996732,
+      "upper90_transformed": 1.1880159746626429,
+      "covered90": false,
+      "absolute_error": 0.10456263094350593,
+      "persistence_error": 0.03139139881062891,
+      "interval_score90": 0.7204328635992194
+    },
+    {
+      "group": 1,
+      "outcome": 2,
+      "observed_transformed": 0.2243033142873522,
+      "median_transformed": 0.3145162975482074,
+      "lower90_transformed": 0.25859792320434494,
+      "upper90_transformed": 0.37203257192176437,
+      "covered90": false,
+      "absolute_error": 0.09021298326085522,
+      "persistence_error": 0.09100237011100695,
+      "interval_score90": 0.7993268270572742
+    },
+    {
+      "group": 1,
+      "outcome": 3,
+      "observed_transformed": 0.3111383931290283,
+      "median_transformed": 0.39895257108589954,
+      "lower90_transformed": 0.2930448074044207,
+      "upper90_transformed": 0.5121115325631501,
+      "covered90": true,
+      "absolute_error": 0.08781417795687124,
+      "persistence_error": 0.05195445251895936,
+      "interval_score90": 0.21906672515872944
+    },
+    {
+      "group": 2,
+      "outcome": 0,
+      "observed_transformed": -0.13293446934367842,
+      "median_transformed": -0.17542559530837334,
+      "lower90_transformed": -0.2964555108190097,
+      "upper90_transformed": -0.06369022000343401,
+      "covered90": true,
+      "absolute_error": 0.042491125964694926,
+      "persistence_error": 0.031848826022702253,
+      "interval_score90": 0.23276529081557573
+    },
+    {
+      "group": 2,
+      "outcome": 1,
+      "observed_transformed": 0.9575899046934071,
+      "median_transformed": 0.9843849873380737,
+      "lower90_transformed": 0.9370114654662183,
+      "upper90_transformed": 1.0342630059550255,
+      "covered90": true,
+      "absolute_error": 0.026795082644666568,
+      "persistence_error": 0.016667461994088972,
+      "interval_score90": 0.09725154048880724
+    },
+    {
+      "group": 2,
+      "outcome": 2,
+      "observed_transformed": 0.506623840155661,
+      "median_transformed": 0.5305484535060142,
+      "lower90_transformed": 0.5057764003547883,
+      "upper90_transformed": 0.5567167858043698,
+      "covered90": true,
+      "absolute_error": 0.02392461335035323,
+      "persistence_error": 0.01601434786377276,
+      "interval_score90": 0.05094038544958146
+    },
+    {
+      "group": 2,
+      "outcome": 3,
+      "observed_transformed": 0.6124038626950064,
+      "median_transformed": 0.6371022774340476,
+      "lower90_transformed": 0.5972165794164659,
+      "upper90_transformed": 0.6827887702686299,
+      "covered90": true,
+      "absolute_error": 0.02469841473904122,
+      "persistence_error": 0.014489228437674417,
+      "interval_score90": 0.08557219085216405
+    }
+  ],
+  "scope": "Retrospective conditional terminal-wave check. Cohort, weights, and design covariance use final-wave information; not a real-time or independent validation. Errors are on mixed transformed scales, so report each outcome separately."
+}

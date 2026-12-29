@@ -1,0 +1,189 @@
+\section{Introduction}
+
+Kinship extends beyond shared residence. People may live with only a small subset of their relatives while maintaining relationships across households and generations. Research on multigenerational bonds has long challenged the nuclear household as a sufficient description of family life \citep{bengtson2001}. Demographic projections further show that the size and generational composition of kinship can change substantially with fertility and survival \citep{alburez2023}. These developments motivate measures that distinguish which relatives are available from who lives together.
+
+Kin availability and care exchange are related but distinct. The Informal Care Model connects caregiving to recipients' needs, relationship quality, obligations, practical constraints and the wider support network \citep{broese2016}. A count of relatives cannot by itself establish whether someone gives or receives assistance. From the recipient perspective, European evidence links family structure to care gaps and to the mix of family, non-family and paid help \citep{wu2023}. From the provider perspective, it is useful to distinguish participation in care from the relationship through which that care is delivered.
+
+Partnership configuration may shape this distinction through both family opportunities and social relationships. British research on care to parents and parents-in-law demonstrates the importance of examining the couple and both sides of its parental generation \citep{henz2009}. Recent European work has also directly investigated links between kinship configuration and family versus non-family care provision; a SHARE-based colloquium analysis reports greater non-family care among people without partners and children \citep{bertogg2026}. Our study therefore does not claim to introduce the distinction between family and non-family care. It examines a complementary UK panel setting, combining non-residential kinship composition with recorded recipient relationships and an explicit assessment of small-subgroup uncertainty.
+
+Family diversity also requires careful measurement. A review of social support among older lesbian, gay and bisexual adults highlights the role of friendship and family-of-choice relationships, while identifying methodological limitations in that evidence \citep{hawthorne2020}. Broader research documents variation in family relationships among sexual and gender minority populations \citep{nas2020}. However, the recorded sex of co-residential partners does not identify sexual orientation, gender identity or chosen family. Including same-sex partnerships in a general family comparison broadens its coverage without making those measures interchangeable.
+
+We analyse a retained longitudinal cohort from Understanding Society in the United Kingdom. Three questions guide the analysis. How does non-residential kinship composition differ across partnership configurations? How are individual kinship indicators associated with reporting care to parents or parents-in-law and to friends or neighbours? How precise and robust are the partnership comparisons, particularly for the small same-sex partnership subgroup? The analysis combines a descriptive Bayesian model of aggregate kinship trajectories with individual-level models of care provision. Its contribution is to connect composition, change and recipient relationships beyond the household while distinguishing substantive associations from measurement and inferential limits.
+
+\section{Data and analytical cohort}
+
+\subsection{Study and selection}
+
+We use the 22nd edition of Understanding Society, UK Data Service study 6614 \citep{ukhls2026}. Although the downloaded release contains waves 1--16, this analysis uses waves 3, 5, 7, 9, 11, and 13, for which the selected non-residential kinship measures were assembled consistently enough for the present exploratory analysis. Interviews in this cohort span 2011--2013 at wave 3 and 2021--2023 at wave 13. A survey-wave interval is approximately two years, not an exact calendar interval for each respondent.
+
+We retained adult respondents with resolved partnership classification, complete values of the four selected kinship outcomes at all six waves, valid survey-design identifiers, and a positive wave-13 longitudinal adult interview weight, \texttt{m\_indinub\_lw}. The retained cohort contains 12,002 people and 72,012 person-wave observations. This is a balanced complete-case cohort; it is not a succession of representative cross-sections of all UK adults. The longitudinal weight does not additionally correct selection arising from item completeness or all restrictions imposed here.
+
+The care analyses use waves 5--13 so that a prior kinship observation is available for the change indicator. Of 60,010 eligible observations, 35 had neither a valid yes nor a valid no response to the care question. The resulting 59,975 observations include 8,222 affirmative care responses. These are person-wave events, not distinct caregivers. Across those five waves, 132 people contributed 524 observations classified as same-sex partnerships, and 43 reported care provision while in that category. Group membership may change between waves; counts of distinct people by group are consequently not mutually exclusive.
+
+\subsection{Partnership classification}
+
+Partners were linked using the partner identifier and household roster. Linked partnerships required co-residence, reciprocal links, adult partners, and valid binary recorded-sex values. Same-sex and different-sex categories refer to equality or difference in those recorded values. Relationship-code checks supported the identification of spouses, cohabiting partners, or civil partners. The third category comprises respondents with the designated no-linked-partner code; unresolved records were excluded.
+
+This operational definition describes partnership records. It does not identify all lesbian, gay, bisexual, transgender, or other sexual and gender minority respondents. It omits non-co-residential relationships from the partnership comparison and does not distinguish chosen-family ties. The analysis includes general family configurations while recognising these limits.
+
+\subsection{Kinship and care measures}
+
+The four kinship outcomes are parental presence outside the household and counts of non-residential siblings, children, and grandchildren. A positive parental indicator requires a reported mother, father, stepmother, or stepfather living elsewhere. The count measures follow the questionnaire routing: a verified absence is assigned zero, whereas negative response codes are treated as missing rather than automatically recoded to zero. Questionnaire definitions include step and adoptive relationships; half-sibling wording is explicit from wave 5 but not identically stated at wave 3. A sensitivity analysis excludes the first transition. The count harmonisation uses an upper cap of 20, which does not alter observed counts in the retained cohort.
+
+These measures do not enumerate total living kin. Parents are measured as presence rather than a count, and the other three measures exclude relatives living with the respondent. They also omit other relationship categories. Consequently, the parental probability cannot be added to sibling, child, and grandchild counts to construct total family size.
+
+The care outcome is the response to \texttt{aidxhh}: regular service or help provided to a sick, disabled, or elderly person outside the household, excluding help provided as part of employment. We verified the central wording in the six questionnaires and coded yes as one and no as zero. Care recipients may be relatives or non-relatives. The measure identifies provision rather than receipt of help, and it does not establish that a parent is the recipient. We do not analyse \texttt{aidhrs}, because those reported hours combine care inside and outside the household.
+
+\section{Methods}
+
+\subsection{Structural indicators and their domains}
+
+For respondent $i$ and wave $t$, let $h_{it},c_{it},n_{it}$ denote non-residential sibling, child, and grandchild counts. Define the three-category subtotal
+\begin{equation}
+S_{it}=h_{it}+c_{it}+n_{it}.
+\end{equation}
+When $S_{it}>0$, the composition is $\boldsymbol p_{it}=(h_{it},c_{it},n_{it})/S_{it}$. We define the descendant share $D_{it}=p_{it,c}+p_{it,n}$, sibling share $p_{it,h}$, and diversity
+\begin{equation}
+H_{it}=-\sum_{k\in\{h,c,n\}}p_{it,k}\log p_{it,k},
+\end{equation}
+using $0\log0=0$. The maximum entropy is $\log3$; this describes balance among three kin categories, not diversity of family identities. Between consecutive available waves, compositional change is
+\begin{equation}
+T_{it}=\frac12\sum_k|p_{it,k}-p_{i,t-1,k}|.
+\end{equation}
+It is defined only when both subtotals are positive and lies between zero and one. It can reflect changes in residence or reporting as well as changes in the existence of relatives; it does not measure dissolution of individual ties.
+
+For regression, undefined proportions and entropy are coded zero with an explicit current-zero-subtotal indicator. Undefined change is coded zero with indicators for a previous zero subtotal and for both subtotals being positive. These state indicators distinguish absence of a defined composition from a measured absence of change. Their isolated coefficients are not interpreted as effects of having no family. Sibling and descendant shares are not both included, since they sum to one whenever defined. Parental presence enters separately. Full verticalisation and intergenerational balance are not estimable from these four responses.
+
+\subsection{Aggregate description of kinship}
+
+Within each partnership group and wave, direct weighted kinship estimates were standardised to the weighted baseline age distribution of the retained cohort across ages 16--39, 40--59, and 60+. The fixed reference proportions were 0.350, 0.401, and 0.249. This coarse adjustment leaves potential residual age differences within bands. Shared, stratified PSU bootstrap multipliers generated 1,500 replicates and a covariance matrix across the 72 group--wave--outcome estimates. The available design frame included zero-contribution sampling units, not only those represented by cohort members.
+
+A multivariate Bayesian dynamic model then described the transformed estimates, retaining their full estimated covariance. Counts were mapped to expected reported counts between zero and 20, and parental presence to a probability. Appendix~\ref{app:dynamic} gives the specification. Indicators describing aggregate composition were calculated separately for every posterior draw. A ratio of aggregate means is not an average of individual ratios, so these summaries are not the covariates in the individual care model. Neither uncertainty in the reference age distribution nor uncertainty in the estimated design covariance was propagated.
+
+The aggregate model is used here for description. A retrospective final-wave check covered only eight of 12 held-out estimates with nominal 90\% intervals and did not demonstrate reliable forecasting. Because the cohort selection, final-wave weights, and covariance used later information, even that check is not a real-time forecasting exercise. We do not use it to claim predictive validity for either model.
+
+\subsection{Recipient-specific outcomes and analytical domain}
+
+The primary care outcomes concern reported help outside the household to a parent or parent-in-law and to a friend or neighbour. Variables \texttt{aidhu1} and \texttt{aidhu2} identify the relationships of the first two persons mentioned, while \texttt{naidxhh} records the recipient count. The first two persons mentioned are not necessarily the principal recipients. The parental category combines own parents and parents-in-law; the friend/neighbour category does not identify chosen family.
+
+Each outcome is binary and includes eligible non-caregivers as zeros. Caregivers must have a positive known recipient count, a classified first relationship and, when reporting more than one recipient, a classified second relationship. Unspecified ``other'' and missing relationships are excluded rather than assigned to non-kin. These restrictions remove 330 records from the any-care sample, leaving 59,645 observations from 12,002 people. There are 4,928 parental/in-law events from 2,398 distinct people and 1,622 friend/neighbour events from 1,070 people. Within the same-sex partnership category, these outcomes involve 32 and ten distinct people, respectively. The outcomes may overlap, and the two models do not constitute a multinomial allocation model. For caregivers reporting more than two recipients, a zero means the target relationship was not recorded among the first two, rather than absent from their complete care network.
+
+\subsection{Weighted Bernoulli models and design-adjusted inference}
+
+For each recipient outcome, the working marginal mean is
+\begin{equation}
+\operatorname{logit}(p_{it})=\alpha+\boldsymbol\gamma^{\mathsf T}G_{it}
++f(a_{it})+\delta F_{it}+\lambda_t+\beta_P P_{it}
++\beta_S\log(1+S_{it})+\beta_D D_{it}+\beta_H H_{it}
++\beta_T T_{it}+\boldsymbol\zeta^{\mathsf T}Z_{it}.
+\end{equation}
+Here $G$ denotes partnership category, $F$ recorded female sex, $P$ non-residential parental presence and $Z$ the three zero-subtotal/domain flags. Age uses a restricted cubic spline with knots at 20, 35, 50, 65 and 85 years. Wave 5 is the reference for wave indicators. The full design matrix has 20 coefficients and rank 20. Partnership associations are common across waves; group-by-kinship interactions and person-specific random effects are not estimated. This retains a marginal interpretation when comparing estimation procedures.
+
+The weighted Bernoulli pseudo-posterior is
+\begin{equation}
+\pi_w(\boldsymbol\beta\mid y)\propto\pi(\boldsymbol\beta)
+\prod_{it}\{p_{it}^{y_{it}}(1-p_{it})^{1-y_{it}}\}^{\widetilde w_{it}},
+\qquad \sum_{it}\widetilde w_{it}=n,
+\end{equation}
+where $\boldsymbol\beta$ collects all coefficients and $\widetilde w$ is the longitudinal weight normalised to mean one over the analytical records. Priors are independent normals on the original coefficient scales. The intercept has mean $\operatorname{logit}(0.12)$ and standard deviation 2; other prior means are zero, with standard deviations 2.5 for age-basis coefficients and 1.5 for remaining coefficients. Four NUTS chains each use 1,500 warm-up iterations and 1,500 retained draws. Computational whitening preserves these priors.
+
+The Bernoulli product is a working likelihood, not a claim that repeated interviews are independent. We distinguish fitting a weighted regression from estimating uncertainty under a complex survey design \citep{lumley2017}. At the raw pseudo-posterior mean, we calculate weighted information $H$ and the covariance $J$ of scores summed within PSUs and centred within strata. The available frame contains 10,952 PSUs in 1,966 strata, with no singleton strata. PSUs with no analytical observations contribute zero scores but remain in stratum centring. All interviews from each person share a PSU. Thus the design covariance $V=H^{-1}JH^{-1}$ retains their contribution to within-unit dependence. No finite-population correction is applied.
+
+We use the scale-and-shape adjustment of \citet{williams2021}, estimating $J$ analytically from the stratified PSU scores. With upper triangular roots $R_1^{\mathsf T}R_1=V$ and $R_2^{\mathsf T}R_2=H^{-1}$, row draws are transformed as
+\begin{equation}
+\boldsymbol\beta^{a(s)}=(\boldsymbol\beta^{(s)}-\overline{\boldsymbol\beta})R_2^{-1}R_1+\overline{\boldsymbol\beta}.
+\end{equation}
+We report medians and equal-tail 95\% intervals of the adjusted draws. This procedure allows non-normal sample distributions, but its design correction remains asymptotic. The adjusted draws are not an exact generative posterior for sampling, nonresponse and longitudinal dependence. Their empirical covariance need not equal $V$ exactly under finite prior information and non-normality. Appendix~\ref{app:covariance} gives the score covariance.
+
+\subsection{Contrasts, benchmarks and uncertainty checks}
+
+Odds ratios describe conditional covariate associations and are not probability ratios or causal effects. We also standardise fitted probabilities to the weighted wave-13 covariate distribution in the recipient-model sample, setting partnership category in turn to each group. These intervals condition on the reference covariates and do not propagate uncertainty in their distribution.
+
+As benchmarks, we retain the initial analysis of any outside-household care and the earlier recipient-specific Gaussian-summary Bayesian procedure. The latter combines weighted logistic coefficient estimates and their design covariance with normal priors. Unlike the Bernoulli procedure, it applies the prior after constructing the design-based normal approximation. Comparing the two therefore examines the combined consequences of direct response modelling and the order of regularisation and design adjustment; it is not a change in likelihood shape alone.
+
+For the Bernoulli models, partnership-prior standard deviations of 0.5, 1.5 and 3 are compared while other priors remain fixed. Exact prior-density importance ratios reweight the raw NUTS draws, and the design adjustment is recalculated. Pareto-tail and weight-overlap diagnostics assess whether reweighting is adequate. We also refit the penalised mode in 1,000 stratified Rao--Wu PSU bootstrap replicates per outcome and after deleting, in turn, every PSU containing a same-sex-partnered target caregiver. Each replicate keeps complete PSUs and normalises the weights to the same record total. Bootstrap percentiles and deletion ranges describe sampling sensitivity of an estimator; they are not posterior intervals or evidence of known coverage.
+
+Additional sensitivity analyses under the earlier Gaussian-summary procedure restrict caregivers to at most two recorded recipients, use the first recipient only or exclude the initial kinship transition. Their scope is retained explicitly rather than presented as new NUTS fits. An illustrative fixed-covariate simulation evaluated the earlier approximation, not the new adjusted Bernoulli procedure. Details and results appear in the appendix. Recipient analyses were developed after the initial any-care analysis and are exploratory. Intervals are pointwise, without multiplicity adjustment; no equivalence margin was prespecified.
+
+\section{Results}
+
+\subsection{Non-residential kinship composition}
+
+The aggregate model describes different non-residential kinship compositions across partnership categories (Figure~\ref{fig:kinship}; Table~\ref{tab:kin}). At wave 13, parental presence outside the household was estimated at 71.0\% in the same-sex partnership group and 64.4\% in the different-sex group. Corresponding mean counts were 1.81 versus 1.64 siblings, 0.25 versus 0.76 children and 0.37 versus 0.85 grandchildren. Posterior contrast intervals excluded zero for parental presence, children and grandchildren, but not siblings.
+
+The sibling--child--grandchild subtotal was 2.44 in the same-sex partnership group and 3.24 in the different-sex group. Siblings accounted for 74.5\% and 50.4\% of these aggregate subtotals, respectively; three-category entropy was 0.74 versus 1.04. These summaries describe concentration among kin categories. They do not measure diversity of identities or overall family support. Lower non-residential descendant counts also cannot establish fewer descendants in total without incorporating co-resident relatives.
+
+\begin{figure}[htbp]\centering\includegraphics[width=\textwidth]{figures/kinship.png}\caption{Age-standardised non-residential kinship trajectories by partnership configuration. Lines are posterior medians and shading denotes 95\% credible intervals. Parental presence is a probability; other outcomes are mean reported counts. The retained cohort and reference age distribution are fixed, but partnership group membership may change.}\label{fig:kinship}\end{figure}
+\input{tables/kin}
+
+\subsection{Reported recipient relationships}
+
+Respondents without a linked co-residential partner had lower adjusted odds of reporting care to a parent or parent-in-law than those in different-sex co-residential partnerships (OR 0.77, design-adjusted 95\% interval 0.67--0.88). Their odds of reporting care to a friend or neighbour were higher (OR 1.72, 1.46--2.03). These estimates concern the two outcomes separately, not a formal test of substitution or a joint comparison of coefficients.
+
+Same-sex versus different-sex partnership contrasts remained imprecise: OR 1.14 (0.67--1.87) for parental/in-law care and 1.12 (0.53--2.11) for friend/neighbour care. The latter estimate rests on ten distinct same-sex-partnered caregivers. Both intervals allow associations in either direction, including substantively meaningful differences. They do not establish equivalence or a distinct LGBTQ+ caregiving pattern.
+
+At wave 13, standardised parental/in-law care probabilities were approximately 6.3\% for different-sex partnerships, 7.1\% for same-sex partnerships and 5.1\% for the no-linked-partner category. Corresponding friend/neighbour probabilities were 1.6\%, 1.8\% and 2.8\% (Figure~\ref{fig:probabilities}). These are comparisons over the same covariate distribution of all eligible respondents, not percentages conditional on already being a caregiver.
+
+\input{tables/primary_recipients}
+\begin{figure}[htbp]\centering\includegraphics[width=\textwidth]{figures/primary_probabilities.png}\caption{Wave-13 model-standardised probabilities by recipient relationship. Points are medians and lines are equal-tail 95\% intervals from design-adjusted Bernoulli draws. Every partnership category uses the same weighted covariate distribution; intervals condition on that distribution.}\label{fig:probabilities}\end{figure}
+
+\subsection{Structural indicators and the any-care benchmark}
+
+Non-residential parental presence showed a strong positive association with reporting parental/in-law care (OR 13.71, 11.60--16.29). This reflects, in part, the opportunity to have a recipient of the relevant type. It is not evidence for a causal effect of parental presence on an otherwise equivalent set of care opportunities. Moreover, the predictor concerns own parents and step-parents, whereas the outcome also includes parents-in-law.
+
+A 0.10 increase in descendant share corresponded to OR 1.04 (1.02--1.06) for parental/in-law care, conditional on the other indicators. For friend/neighbour care, a 0.10 increase in compositional change corresponded to OR 0.95 (0.91--0.99). Size and entropy did not individually have intervals excluding one in either model. The negative association between parental presence and friend/neighbour care was less robust across procedures: its adjusted Bernoulli interval narrowly excluded one, whereas the earlier design-bootstrap interval included one. We therefore do not treat it as a stable inverse association.
+
+The initial any-care benchmark gave OR 1.15 (Gaussian-summary 95\% credible interval 0.75--1.78) for same-sex versus different-sex partnerships and 1.06 (0.97--1.17) for no linked partner versus different-sex partnerships. Thus the combined participation outcome concealed the opposing directions observed for the two recorded recipient relationships. These models have slightly different analytical domains because the recipient models additionally require classified recipient information. Appendix~\ref{app:benchmarks} documents the benchmark and its sensitivities.
+
+\subsection{Robustness and small-subgroup uncertainty}
+
+The two Bernoulli models had maximum raw or adjusted $\widehat R$ below 1.002, no divergent transitions and minimum adjusted tail effective sample sizes above 3,600. Analytic likelihood gradients agreed with finite differences, and recalculated design covariances matched the earlier implementation at its fitted coefficients. These checks establish computational adequacy, not substantive validity or nominal coverage.
+
+Direct Bernoulli modelling did not change the partnership conclusions relative to the Gaussian-summary procedure (Table~\ref{tab:methodcomparison}). Changing the partnership-prior standard deviation from 0.5 to 3 retained imprecise same-sex contrasts and the directions of the no-linked-partner associations. Importance-weight effective sample sizes exceeded 5,600 of 6,000 retained draws and all nontrivial Pareto $k$ estimates were below 0.12, supporting adequate overlap for this reweighting exercise.
+
+All 1,000 penalised bootstrap refits per outcome converged. One friend/neighbour replicate retained no same-sex target caregivers; the proper prior gave a finite mode rather than an unbounded coefficient. Nevertheless, its subgroup bootstrap distribution remained left-skewed. Percentile OR intervals were 0.61--1.77 for parental/in-law care and 0.42--2.03 for friend/neighbour care. Deleting one event-containing PSU produced subgroup mode ORs ranging from 0.92 to 1.18 and from 0.93 to 1.11, respectively. The direction of the small-subgroup point estimate can therefore change with the removal of one cluster.
+
+The no-linked-partner comparison was more stable. Penalised-bootstrap OR intervals were 0.67--0.88 for parental/in-law care and 1.45--2.02 for friend/neighbour care; event-PSU deletion left point estimates close to 0.77 and 1.72. The earlier recipient-definition and transition sensitivity checks retained the same directional pattern. Regularisation improves numerical behaviour in sparse replicates, but neither it nor a covariance correction creates additional caregivers or guarantees small-sample coverage.
+
+\input{tables/method_comparison}
+\FloatBarrier
+
+\section{Discussion}
+
+This study distinguishes the composition of non-residential kinship, overall care participation and the relationships through which care is reported. In the retained UK cohort, respondents without a linked co-residential partner had lower adjusted odds of reporting parental/in-law care and higher odds of reporting friend/neighbour care than those in different-sex partnerships. The corresponding any-care contrast was imprecise. The substantive contribution is therefore the different association pattern revealed by recipient relationships, rather than a general claim that one configuration provides more care.
+
+The findings complement research connecting kinship structure to care arrangements and unmet need \citep{wu2023}, as well as emerging work on family and non-family care provision \citep{bertogg2026}. We add a longitudinal UK description in which composition and change indicators are linked to recorded recipient categories and same-sex partnerships remain visible despite their small sample size. This is an empirical extension within a wider literature, not evidence that non-family care or its links with family structure have previously been overlooked entirely.
+
+The parental/in-law comparison requires particular caution. Co-residential partnership can expand access to parents-in-law, and earlier British research demonstrates the importance of distinguishing own-parent from in-law care \citep{henz2009}. Our outcome combines those relationships. Its association with partnership status may partly reflect opportunity rather than a propensity to provide care given equivalent needs. The strong parental-presence association has a similar interpretation. Parental health and age, geographical proximity, relationship quality and respondents' employment or resources remain possible explanations beyond the covariates included here. These unmeasured dimensions are central to theoretical accounts of caregiving \citep{broese2016}.
+
+The higher friend/neighbour-care odds in the no-linked-partner category do not demonstrate replacement of family care by friendship. The outcomes can coexist, and neither a causal contrast nor a transition between recipient types was estimated. Nor does recorded care provision establish support received, care adequacy, burden or unmet need. The results motivate attention to support beyond the household, while leaving those policy-relevant outcomes for further measurement.
+
+Including same-sex partnerships broadens the comparison without establishing a distinctive caregiving pattern. Their aggregate kinship composition was more concentrated in siblings, whereas recipient-specific partnership contrasts remained imprecise. This separation between composition and observed care is consistent with the need to distinguish social-network structure from support exchanges. Reviews of older LGB adults' support describe friendship and family-of-choice ties \citep{hawthorne2020}, but our recorded-sex partnership classification and friend/neighbour category cannot identify those constructs. The analysis does not represent all LGBTQ+ adults or all non-traditional families.
+
+Three measurement limitations are consequential. First, the kinship indicators cover only non-residential siblings, children and grandchildren, with parental presence separate. They omit other relatives and cannot reconstruct individual networks or total living kin. Second, only the first two recipients' relationships are recorded, so absence of a recorded relationship is not absence from the full care network. Third, the six-wave complete-case cohort conditions on continued observation and item completeness. The final-wave longitudinal weight does not correct every selection restriction; exclusions for unknown recipient relationships introduce further selection. Results should therefore be interpreted for this retained cohort rather than as representative annual estimates for all UK adults.
+
+Inferential limitations also remain. The weighted Bernoulli model uses a working marginal likelihood and an asymptotic design correction, not a full generative model of longitudinal response and sampling. The sparse-subgroup bootstrap remains asymmetric, and priors and repeated interviews do not resolve the limited number of distinct caregivers. The care analyses are exploratory and do not include a joint test of all kinship indicators, an equivalence test, causal identification or out-of-sample predictive validation. The aggregate dynamic model supports description but its retrospective check does not justify forecasting claims. These limits constrain the strength of the conclusions rather than removing the value of the observed relational pattern.
+
+\section{Conclusion}
+
+In this Understanding Society cohort, partnership configuration is associated with the recorded destinations of care outside the household. The no-linked-partner category has lower adjusted odds of parental/in-law care and higher odds of friend/neighbour care than different-sex co-residential partnerships, a pattern retained across the examined estimation and sensitivity procedures. Same-sex partnership comparisons remain imprecise. Combining kinship composition indicators with recipient relationships provides a more informative description than overall care participation alone, while recognising that kin availability, care provision and support received are different outcomes.
+
+\section*{Data and code availability}
+
+The source microdata are available through UK Data Service study 6614 under its access and End User Licence conditions \citep{ukhls2026}. They are not redistributed. The accompanying replication package contains preparation and analysis scripts, aggregate results, figure-generation code, software versions and access instructions. Authorised users of the corresponding Stata release can run the analysis. Repository access is described in the accompanying README; a persistent archive DOI has not been assigned.
+
+\section*{Acknowledgements}
+
+We acknowledge the Understanding Society participants and the University of Essex, Institute for Social and Economic Research, as well as UK Data Service for access to the study. The source study is supported by the Economic and Social Research Council and other funders identified in the data documentation. Responsibility for this analysis rests with the authors.
+
+\section*{Funding and competing interests}
+
+The authors received no funding for this study and declare no competing interests.
+
+\section*{Research ethics}
+
+This study analyses de-identified secondary survey data obtained under UK Data Service access conditions. It involved no new participant recruitment or contact and no attempt to identify respondents. Source microdata and respondent identifiers are not redistributed.
+
+\section*{Disclosure of AI assistance}
+
+OpenAI Codex was used to assist with code development and execution, literature searches, manuscript drafting, LaTeX preparation and plotting code. Figures were produced programmatically from numerical analysis outputs. The tool was not used to generate or fabricate participant records. The authors are responsible for reviewing the analyses, references and final manuscript.

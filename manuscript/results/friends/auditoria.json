@@ -1,0 +1,17 @@
+{
+  "source_personwaves": 72012,
+  "eligible_lag_personwaves": 60010,
+  "excluded_outcome_or_recipient_unknown_lag": 365,
+  "age_min": 16.0,
+  "age_max": 101.0,
+  "posterior_method": "Exact Gaussian update conditional on asymptotic design-normal likelihood for survey logistic coefficient estimates; not full Bernoulli MCMC.",
+  "primary_waves": [
+    5,
+    7,
+    9,
+    11,
+    13
+  ],
+  "zero_composition": "Fractions and entropy set to zero with explicit zero-subtotal indicator; transformation zero outside both-positive state with previous-zero and both-positive flags.",
+  "group_effect": "Common association across waves; no interaction with kin indicators estimated."
+}

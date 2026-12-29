@@ -1,0 +1,26 @@
+{
+  "parents": {
+    "diagnostics_passed": true,
+    "raw_and_adjusted_max_rhat": 1.0019153718434715,
+    "min_tail_ess": 3657.0,
+    "divergences": 0,
+    "full_bootstrap_refits": 1000,
+    "gradient_error": 1.2909783020376153e-08
+  },
+  "friends": {
+    "diagnostics_passed": true,
+    "raw_and_adjusted_max_rhat": 1.001606610735518,
+    "min_tail_ess": 3923.0,
+    "divergences": 0,
+    "full_bootstrap_refits": 1000,
+    "gradient_error": 7.284033265442247e-09
+  },
+  "pdf_pages_visually_reviewed": 3,
+  "figures_visually_reviewed": 2,
+  "latex_compile_clean": true,
+  "source_microdata_included": false,
+  "prior_sensitivity_method": "importance reweighting with overlap checks",
+  "new_nuts_fits": 2,
+  "retained_draws_per_fit": 6000,
+  "complete_generative_sampling_model": false
+}

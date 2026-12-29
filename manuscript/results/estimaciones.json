@@ -1,0 +1,842 @@
+[
+  {
+    "indicator": "subtotal_hermanos_hijos_nietos",
+    "group": "different_sex",
+    "wave": 3,
+    "lower": 3.726399895699824,
+    "median": 3.81020219471324,
+    "upper": 3.8945943703113097
+  },
+  {
+    "indicator": "subtotal_hermanos_hijos_nietos",
+    "group": "same_sex",
+    "wave": 3,
+    "lower": 2.20053899729391,
+    "median": 2.7024527448623745,
+    "upper": 3.249226722650605
+  },
+  {
+    "indicator": "subtotal_hermanos_hijos_nietos",
+    "group": "no_linked_partner",
+    "wave": 3,
+    "lower": 3.313718510586395,
+    "median": 3.445828956652396,
+    "upper": 3.583074861583319
+  },
+  {
+    "indicator": "subtotal_hermanos_hijos_nietos",
+    "group": "different_sex",
+    "wave": 5,
+    "lower": 3.663290896010003,
+    "median": 3.754962722134798,
+    "upper": 3.8467128475267027
+  },
+  {
+    "indicator": "subtotal_hermanos_hijos_nietos",
+    "group": "same_sex",
+    "wave": 5,
+    "lower": 2.288323593338467,
+    "median": 2.697569875305903,
+    "upper": 3.149261809830142
+  },
+  {
+    "indicator": "subtotal_hermanos_hijos_nietos",
+    "group": "no_linked_partner",
+    "wave": 5,
+    "lower": 3.264206540797632,
+    "median": 3.3950293906860978,
+    "upper": 3.5310558956546063
+  },
+  {
+    "indicator": "subtotal_hermanos_hijos_nietos",
+    "group": "different_sex",
+    "wave": 7,
+    "lower": 3.601460056379447,
+    "median": 3.6970132920789665,
+    "upper": 3.792279724704156
+  },
+  {
+    "indicator": "subtotal_hermanos_hijos_nietos",
+    "group": "same_sex",
+    "wave": 7,
+    "lower": 2.2995894860968837,
+    "median": 2.6683976546385213,
+    "upper": 3.0839133820564917
+  },
+  {
+    "indicator": "subtotal_hermanos_hijos_nietos",
+    "group": "no_linked_partner",
+    "wave": 7,
+    "lower": 3.210729186720144,
+    "median": 3.335248593317484,
+    "upper": 3.4621348018515534
+  },
+  {
+    "indicator": "subtotal_hermanos_hijos_nietos",
+    "group": "different_sex",
+    "wave": 9,
+    "lower": 3.4395623925612933,
+    "median": 3.5210947769095418,
+    "upper": 3.604493989898357
+  },
+  {
+    "indicator": "subtotal_hermanos_hijos_nietos",
+    "group": "same_sex",
+    "wave": 9,
+    "lower": 2.222518220193485,
+    "median": 2.5767538939370906,
+    "upper": 2.977089039022493
+  },
+  {
+    "indicator": "subtotal_hermanos_hijos_nietos",
+    "group": "no_linked_partner",
+    "wave": 9,
+    "lower": 3.181317879270432,
+    "median": 3.3009303030747343,
+    "upper": 3.427577455908049
+  },
+  {
+    "indicator": "subtotal_hermanos_hijos_nietos",
+    "group": "different_sex",
+    "wave": 11,
+    "lower": 3.2859698185801154,
+    "median": 3.3674819800992166,
+    "upper": 3.4512049139669547
+  },
+  {
+    "indicator": "subtotal_hermanos_hijos_nietos",
+    "group": "same_sex",
+    "wave": 11,
+    "lower": 2.149812555780441,
+    "median": 2.5209757329300744,
+    "upper": 2.9410940763790303
+  },
+  {
+    "indicator": "subtotal_hermanos_hijos_nietos",
+    "group": "no_linked_partner",
+    "wave": 11,
+    "lower": 3.0802358764154065,
+    "median": 3.2057941010950524,
+    "upper": 3.338327603261776
+  },
+  {
+    "indicator": "subtotal_hermanos_hijos_nietos",
+    "group": "different_sex",
+    "wave": 13,
+    "lower": 3.1617570189870983,
+    "median": 3.2417647109427743,
+    "upper": 3.3254864316234722
+  },
+  {
+    "indicator": "subtotal_hermanos_hijos_nietos",
+    "group": "same_sex",
+    "wave": 13,
+    "lower": 2.080734832693599,
+    "median": 2.4363280146806057,
+    "upper": 2.827283001320137
+  },
+  {
+    "indicator": "subtotal_hermanos_hijos_nietos",
+    "group": "no_linked_partner",
+    "wave": 13,
+    "lower": 2.997997762497992,
+    "median": 3.1313686925315767,
+    "upper": 3.267001343915447
+  },
+  {
+    "indicator": "fraccion_descendiente",
+    "group": "different_sex",
+    "wave": 3,
+    "lower": 0.4743468216889052,
+    "median": 0.4838829398204994,
+    "upper": 0.49386765203323674
+  },
+  {
+    "indicator": "fraccion_descendiente",
+    "group": "same_sex",
+    "wave": 3,
+    "lower": 0.17869637698952537,
+    "median": 0.2942228909080512,
+    "upper": 0.41096297665000736
+  },
+  {
+    "indicator": "fraccion_descendiente",
+    "group": "no_linked_partner",
+    "wave": 3,
+    "lower": 0.48036533217538546,
+    "median": 0.49926778859308757,
+    "upper": 0.5173861097253218
+  },
+  {
+    "indicator": "fraccion_descendiente",
+    "group": "different_sex",
+    "wave": 5,
+    "lower": 0.47810638600187605,
+    "median": 0.4873109822564114,
+    "upper": 0.4972141721367876
+  },
+  {
+    "indicator": "fraccion_descendiente",
+    "group": "same_sex",
+    "wave": 5,
+    "lower": 0.15278958428264855,
+    "median": 0.2525394116621912,
+    "upper": 0.3514440305842678
+  },
+  {
+    "indicator": "fraccion_descendiente",
+    "group": "no_linked_partner",
+    "wave": 5,
+    "lower": 0.47331979560252535,
+    "median": 0.49036442418896353,
+    "upper": 0.5079020113547326
+  },
+  {
+    "indicator": "fraccion_descendiente",
+    "group": "different_sex",
+    "wave": 7,
+    "lower": 0.47814913314613655,
+    "median": 0.4881168310586378,
+    "upper": 0.4984365915857042
+  },
+  {
+    "indicator": "fraccion_descendiente",
+    "group": "same_sex",
+    "wave": 7,
+    "lower": 0.1526861406082168,
+    "median": 0.2466899793432386,
+    "upper": 0.34013582238220585
+  },
+  {
+    "indicator": "fraccion_descendiente",
+    "group": "no_linked_partner",
+    "wave": 7,
+    "lower": 0.46979939956748545,
+    "median": 0.48679171253030057,
+    "upper": 0.5039172532456171
+  },
+  {
+    "indicator": "fraccion_descendiente",
+    "group": "different_sex",
+    "wave": 9,
+    "lower": 0.482638654385061,
+    "median": 0.4929408308764195,
+    "upper": 0.5034450383266629
+  },
+  {
+    "indicator": "fraccion_descendiente",
+    "group": "same_sex",
+    "wave": 9,
+    "lower": 0.15371098625054228,
+    "median": 0.24862701507935395,
+    "upper": 0.341481022556364
+  },
+  {
+    "indicator": "fraccion_descendiente",
+    "group": "no_linked_partner",
+    "wave": 9,
+    "lower": 0.47360864300648287,
+    "median": 0.49011714211073193,
+    "upper": 0.5069409403808309
+  },
+  {
+    "indicator": "fraccion_descendiente",
+    "group": "different_sex",
+    "wave": 11,
+    "lower": 0.4799003112099229,
+    "median": 0.4904811378548691,
+    "upper": 0.501137315426931
+  },
+  {
+    "indicator": "fraccion_descendiente",
+    "group": "same_sex",
+    "wave": 11,
+    "lower": 0.158885424994012,
+    "median": 0.25449304062968225,
+    "upper": 0.35008107323078136
+  },
+  {
+    "indicator": "fraccion_descendiente",
+    "group": "no_linked_partner",
+    "wave": 11,
+    "lower": 0.47141679808614356,
+    "median": 0.48873387794294365,
+    "upper": 0.5063131585926536
+  },
+  {
+    "indicator": "fraccion_descendiente",
+    "group": "different_sex",
+    "wave": 13,
+    "lower": 0.48469410333537555,
+    "median": 0.49589886717713993,
+    "upper": 0.5073798742677019
+  },
+  {
+    "indicator": "fraccion_descendiente",
+    "group": "same_sex",
+    "wave": 13,
+    "lower": 0.15922506994582428,
+    "median": 0.2551193128751802,
+    "upper": 0.34888858792738786
+  },
+  {
+    "indicator": "fraccion_descendiente",
+    "group": "no_linked_partner",
+    "wave": 13,
+    "lower": 0.4701979098720446,
+    "median": 0.4888525879718688,
+    "upper": 0.507377918628145
+  },
+  {
+    "indicator": "fraccion_horizontal",
+    "group": "different_sex",
+    "wave": 3,
+    "lower": 0.5061323479667633,
+    "median": 0.5161170601795007,
+    "upper": 0.5256531783110947
+  },
+  {
+    "indicator": "fraccion_horizontal",
+    "group": "same_sex",
+    "wave": 3,
+    "lower": 0.5890370233499926,
+    "median": 0.7057771090919487,
+    "upper": 0.8213036230104747
+  },
+  {
+    "indicator": "fraccion_horizontal",
+    "group": "no_linked_partner",
+    "wave": 3,
+    "lower": 0.4826138902746784,
+    "median": 0.5007322114069124,
+    "upper": 0.5196346678246146
+  },
+  {
+    "indicator": "fraccion_horizontal",
+    "group": "different_sex",
+    "wave": 5,
+    "lower": 0.5027858278632125,
+    "median": 0.5126890177435885,
+    "upper": 0.5218936139981238
+  },
+  {
+    "indicator": "fraccion_horizontal",
+    "group": "same_sex",
+    "wave": 5,
+    "lower": 0.6485559694157321,
+    "median": 0.7474605883378089,
+    "upper": 0.8472104157173513
+  },
+  {
+    "indicator": "fraccion_horizontal",
+    "group": "no_linked_partner",
+    "wave": 5,
+    "lower": 0.4920979886452674,
+    "median": 0.5096355758110365,
+    "upper": 0.5266802043974746
+  },
+  {
+    "indicator": "fraccion_horizontal",
+    "group": "different_sex",
+    "wave": 7,
+    "lower": 0.5015634084142958,
+    "median": 0.5118831689413622,
+    "upper": 0.5218508668538634
+  },
+  {
+    "indicator": "fraccion_horizontal",
+    "group": "same_sex",
+    "wave": 7,
+    "lower": 0.6598641776177941,
+    "median": 0.7533100206567613,
+    "upper": 0.8473138593917833
+  },
+  {
+    "indicator": "fraccion_horizontal",
+    "group": "no_linked_partner",
+    "wave": 7,
+    "lower": 0.4960827467543829,
+    "median": 0.5132082874696994,
+    "upper": 0.5302006004325146
+  },
+  {
+    "indicator": "fraccion_horizontal",
+    "group": "different_sex",
+    "wave": 9,
+    "lower": 0.49655496167333724,
+    "median": 0.5070591691235804,
+    "upper": 0.517361345614939
+  },
+  {
+    "indicator": "fraccion_horizontal",
+    "group": "same_sex",
+    "wave": 9,
+    "lower": 0.658518977443636,
+    "median": 0.7513729849206461,
+    "upper": 0.8462890137494578
+  },
+  {
+    "indicator": "fraccion_horizontal",
+    "group": "no_linked_partner",
+    "wave": 9,
+    "lower": 0.49305905961916896,
+    "median": 0.5098828578892681,
+    "upper": 0.526391356993517
+  },
+  {
+    "indicator": "fraccion_horizontal",
+    "group": "different_sex",
+    "wave": 11,
+    "lower": 0.49886268457306904,
+    "median": 0.509518862145131,
+    "upper": 0.5200996887900772
+  },
+  {
+    "indicator": "fraccion_horizontal",
+    "group": "same_sex",
+    "wave": 11,
+    "lower": 0.6499189267692186,
+    "median": 0.7455069593703179,
+    "upper": 0.841114575005988
+  },
+  {
+    "indicator": "fraccion_horizontal",
+    "group": "no_linked_partner",
+    "wave": 11,
+    "lower": 0.4936868414073465,
+    "median": 0.5112661220570563,
+    "upper": 0.5285832019138564
+  },
+  {
+    "indicator": "fraccion_horizontal",
+    "group": "different_sex",
+    "wave": 13,
+    "lower": 0.49262012573229813,
+    "median": 0.50410113282286,
+    "upper": 0.5153058966646246
+  },
+  {
+    "indicator": "fraccion_horizontal",
+    "group": "same_sex",
+    "wave": 13,
+    "lower": 0.6511114120726119,
+    "median": 0.7448806871248197,
+    "upper": 0.8407749300541757
+  },
+  {
+    "indicator": "fraccion_horizontal",
+    "group": "no_linked_partner",
+    "wave": 13,
+    "lower": 0.4926220813718551,
+    "median": 0.5111474120281312,
+    "upper": 0.5298020901279555
+  },
+  {
+    "indicator": "diversidad_tres_categorias",
+    "group": "different_sex",
+    "wave": 3,
+    "lower": 1.0195106321923155,
+    "median": 1.0266942543915478,
+    "upper": 1.0336686172833967
+  },
+  {
+    "indicator": "diversidad_tres_categorias",
+    "group": "same_sex",
+    "wave": 3,
+    "lower": 0.5836749034762564,
+    "median": 0.806269933286881,
+    "upper": 0.9533047232929543
+  },
+  {
+    "indicator": "diversidad_tres_categorias",
+    "group": "no_linked_partner",
+    "wave": 3,
+    "lower": 1.0222938884340669,
+    "median": 1.035260619643305,
+    "upper": 1.0462572637095058
+  },
+  {
+    "indicator": "diversidad_tres_categorias",
+    "group": "different_sex",
+    "wave": 5,
+    "lower": 1.0222453993131164,
+    "median": 1.0289514042145234,
+    "upper": 1.035808590942797
+  },
+  {
+    "indicator": "diversidad_tres_categorias",
+    "group": "same_sex",
+    "wave": 5,
+    "lower": 0.5332192938327641,
+    "median": 0.7349379158576255,
+    "upper": 0.8791755467364665
+  },
+  {
+    "indicator": "diversidad_tres_categorias",
+    "group": "no_linked_partner",
+    "wave": 5,
+    "lower": 1.016148087612111,
+    "median": 1.028526247172217,
+    "upper": 1.0399400273704442
+  },
+  {
+    "indicator": "diversidad_tres_categorias",
+    "group": "different_sex",
+    "wave": 7,
+    "lower": 1.0221173019431387,
+    "median": 1.0293577433419068,
+    "upper": 1.0364634320417476
+  },
+  {
+    "indicator": "diversidad_tres_categorias",
+    "group": "same_sex",
+    "wave": 7,
+    "lower": 0.5326885444399352,
+    "median": 0.7249047020261123,
+    "upper": 0.866250966896036
+  },
+  {
+    "indicator": "diversidad_tres_categorias",
+    "group": "no_linked_partner",
+    "wave": 7,
+    "lower": 1.0139797593793909,
+    "median": 1.0266155007358537,
+    "upper": 1.03795535773545
+  },
+  {
+    "indicator": "diversidad_tres_categorias",
+    "group": "different_sex",
+    "wave": 9,
+    "lower": 1.0259800531630703,
+    "median": 1.033355318120103,
+    "upper": 1.040418511383576
+  },
+  {
+    "indicator": "diversidad_tres_categorias",
+    "group": "same_sex",
+    "wave": 9,
+    "lower": 0.5354640391474401,
+    "median": 0.7280875363905681,
+    "upper": 0.8679047266257844
+  },
+  {
+    "indicator": "diversidad_tres_categorias",
+    "group": "no_linked_partner",
+    "wave": 9,
+    "lower": 1.0169350500221765,
+    "median": 1.0289419007120781,
+    "upper": 1.0400083561929503
+  },
+  {
+    "indicator": "diversidad_tres_categorias",
+    "group": "different_sex",
+    "wave": 11,
+    "lower": 1.0241424243238157,
+    "median": 1.0318856673024293,
+    "upper": 1.0392228784513338
+  },
+  {
+    "indicator": "diversidad_tres_categorias",
+    "group": "same_sex",
+    "wave": 11,
+    "lower": 0.5459636454753352,
+    "median": 0.7380811143550308,
+    "upper": 0.8786156995126735
+  },
+  {
+    "indicator": "diversidad_tres_categorias",
+    "group": "no_linked_partner",
+    "wave": 11,
+    "lower": 1.0155489464431877,
+    "median": 1.0281905100058142,
+    "upper": 1.0399311623408338
+  },
+  {
+    "indicator": "diversidad_tres_categorias",
+    "group": "different_sex",
+    "wave": 13,
+    "lower": 1.0280502465598529,
+    "median": 1.036102612325866,
+    "upper": 1.043799828533129
+  },
+  {
+    "indicator": "diversidad_tres_categorias",
+    "group": "same_sex",
+    "wave": 13,
+    "lower": 0.5475004575826138,
+    "median": 0.7390416526070175,
+    "upper": 0.8773696505339382
+  },
+  {
+    "indicator": "diversidad_tres_categorias",
+    "group": "no_linked_partner",
+    "wave": 13,
+    "lower": 1.014255741308612,
+    "median": 1.0281946261843937,
+    "upper": 1.0404255078155233
+  },
+  {
+    "indicator": "presencia_parental",
+    "group": "different_sex",
+    "wave": 3,
+    "lower": 0.6592677663834594,
+    "median": 0.6678875299903371,
+    "upper": 0.6767311717980171
+  },
+  {
+    "indicator": "presencia_parental",
+    "group": "same_sex",
+    "wave": 3,
+    "lower": 0.6182686884951921,
+    "median": 0.6780935882924028,
+    "upper": 0.7333564207104345
+  },
+  {
+    "indicator": "presencia_parental",
+    "group": "no_linked_partner",
+    "wave": 3,
+    "lower": 0.3974782006642331,
+    "median": 0.4167241203952595,
+    "upper": 0.43651919889487534
+  },
+  {
+    "indicator": "presencia_parental",
+    "group": "different_sex",
+    "wave": 5,
+    "lower": 0.6556530601516992,
+    "median": 0.6645866122902395,
+    "upper": 0.6733061254094749
+  },
+  {
+    "indicator": "presencia_parental",
+    "group": "same_sex",
+    "wave": 5,
+    "lower": 0.6505405885799284,
+    "median": 0.7020224445952172,
+    "upper": 0.7516079354120148
+  },
+  {
+    "indicator": "presencia_parental",
+    "group": "no_linked_partner",
+    "wave": 5,
+    "lower": 0.40837286950239776,
+    "median": 0.42891570811256585,
+    "upper": 0.44945275510895344
+  },
+  {
+    "indicator": "presencia_parental",
+    "group": "different_sex",
+    "wave": 7,
+    "lower": 0.6501836184807931,
+    "median": 0.6601015993702735,
+    "upper": 0.6700618914873475
+  },
+  {
+    "indicator": "presencia_parental",
+    "group": "same_sex",
+    "wave": 7,
+    "lower": 0.6676535234510768,
+    "median": 0.7119243708225065,
+    "upper": 0.7533295466489288
+  },
+  {
+    "indicator": "presencia_parental",
+    "group": "no_linked_partner",
+    "wave": 7,
+    "lower": 0.41874929471770284,
+    "median": 0.43908604475827456,
+    "upper": 0.4591183178667379
+  },
+  {
+    "indicator": "presencia_parental",
+    "group": "different_sex",
+    "wave": 9,
+    "lower": 0.6375862433457592,
+    "median": 0.6475566443235057,
+    "upper": 0.6574782800441431
+  },
+  {
+    "indicator": "presencia_parental",
+    "group": "same_sex",
+    "wave": 9,
+    "lower": 0.6703997925626317,
+    "median": 0.7187854183630156,
+    "upper": 0.7653743567071138
+  },
+  {
+    "indicator": "presencia_parental",
+    "group": "no_linked_partner",
+    "wave": 9,
+    "lower": 0.4345828312653177,
+    "median": 0.45504030098885695,
+    "upper": 0.47535019465858014
+  },
+  {
+    "indicator": "presencia_parental",
+    "group": "different_sex",
+    "wave": 11,
+    "lower": 0.6281266806876146,
+    "median": 0.6401362581503847,
+    "upper": 0.6518434008484879
+  },
+  {
+    "indicator": "presencia_parental",
+    "group": "same_sex",
+    "wave": 11,
+    "lower": 0.6631087794763931,
+    "median": 0.710341505271838,
+    "upper": 0.7543404822568016
+  },
+  {
+    "indicator": "presencia_parental",
+    "group": "no_linked_partner",
+    "wave": 11,
+    "lower": 0.4346537675226507,
+    "median": 0.45647420780555203,
+    "upper": 0.47792398770106903
+  },
+  {
+    "indicator": "presencia_parental",
+    "group": "different_sex",
+    "wave": 13,
+    "lower": 0.6314185511334308,
+    "median": 0.6437661445327976,
+    "upper": 0.6556660869489459
+  },
+  {
+    "indicator": "presencia_parental",
+    "group": "same_sex",
+    "wave": 13,
+    "lower": 0.6628055808814792,
+    "median": 0.7096055749088028,
+    "upper": 0.7525810576416965
+  },
+  {
+    "indicator": "presencia_parental",
+    "group": "no_linked_partner",
+    "wave": 13,
+    "lower": 0.4388484489787615,
+    "median": 0.46085441908468905,
+    "upper": 0.4835303306810209
+  },
+  {
+    "indicator": "transformacion_entre_olas",
+    "group": "different_sex",
+    "wave": 5,
+    "lower": 0.000776658213105573,
+    "median": 0.00438125341637647,
+    "upper": 0.009869709946801985
+  },
+  {
+    "indicator": "transformacion_entre_olas",
+    "group": "same_sex",
+    "wave": 5,
+    "lower": 0.012542275258084159,
+    "median": 0.046668714157252864,
+    "upper": 0.10091964782256385
+  },
+  {
+    "indicator": "transformacion_entre_olas",
+    "group": "no_linked_partner",
+    "wave": 5,
+    "lower": 0.0024573527595051744,
+    "median": 0.009328162510747771,
+    "upper": 0.0193015932497726
+  },
+  {
+    "indicator": "transformacion_entre_olas",
+    "group": "different_sex",
+    "wave": 7,
+    "lower": 0.0006107886501778091,
+    "median": 0.0030941417857395306,
+    "upper": 0.007306278617368074
+  },
+  {
+    "indicator": "transformacion_entre_olas",
+    "group": "same_sex",
+    "wave": 7,
+    "lower": 0.0016707897432893086,
+    "median": 0.009680014765282425,
+    "upper": 0.02962555015536447
+  },
+  {
+    "indicator": "transformacion_entre_olas",
+    "group": "no_linked_partner",
+    "wave": 7,
+    "lower": 0.0010776949353372121,
+    "median": 0.005611111916882912,
+    "upper": 0.013788347527634491
+  },
+  {
+    "indicator": "transformacion_entre_olas",
+    "group": "different_sex",
+    "wave": 9,
+    "lower": 0.0019863945916102762,
+    "median": 0.0062033771141282446,
+    "upper": 0.012679061416186363
+  },
+  {
+    "indicator": "transformacion_entre_olas",
+    "group": "same_sex",
+    "wave": 9,
+    "lower": 0.0010158098450996223,
+    "median": 0.0060736579973286395,
+    "upper": 0.019737158595272176
+  },
+  {
+    "indicator": "transformacion_entre_olas",
+    "group": "no_linked_partner",
+    "wave": 9,
+    "lower": 0.0008474577511775009,
+    "median": 0.0049870510686704506,
+    "upper": 0.013777988254865817
+  },
+  {
+    "indicator": "transformacion_entre_olas",
+    "group": "different_sex",
+    "wave": 11,
+    "lower": 0.0009144599619935717,
+    "median": 0.0045306502973485666,
+    "upper": 0.00974485124501775
+  },
+  {
+    "indicator": "transformacion_entre_olas",
+    "group": "same_sex",
+    "wave": 11,
+    "lower": 0.0010692655606875452,
+    "median": 0.006728112582477328,
+    "upper": 0.026211556703406573
+  },
+  {
+    "indicator": "transformacion_entre_olas",
+    "group": "no_linked_partner",
+    "wave": 11,
+    "lower": 0.00086832433774233,
+    "median": 0.0047566810503525125,
+    "upper": 0.013483008762747219
+  },
+  {
+    "indicator": "transformacion_entre_olas",
+    "group": "different_sex",
+    "wave": 13,
+    "lower": 0.0014378283065352988,
+    "median": 0.006615198672998403,
+    "upper": 0.013764558347542966
+  },
+  {
+    "indicator": "transformacion_entre_olas",
+    "group": "same_sex",
+    "wave": 13,
+    "lower": 0.0009134061689334102,
+    "median": 0.005755571186140174,
+    "upper": 0.021315612659276572
+  },
+  {
+    "indicator": "transformacion_entre_olas",
+    "group": "no_linked_partner",
+    "wave": 13,
+    "lower": 0.0008406810835891793,
+    "median": 0.0047305827519734875,
+    "upper": 0.012888694865485818
+  }
+]

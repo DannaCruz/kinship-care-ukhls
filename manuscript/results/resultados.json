@@ -1,0 +1,1405 @@
+{
+  "base": {
+    "n": 59975,
+    "people": 12002,
+    "events": 8222,
+    "terms": [
+      {
+        "term": "intercept",
+        "beta": -2.331720446825898,
+        "lower": -2.798296952837699,
+        "upper": -1.8651439408140968,
+        "odds_ratio": 0.09712849884239089,
+        "or_lower": 0.06091371326572368,
+        "or_upper": 0.15487391560292274,
+        "probability_positive": 5.907950635618668e-23,
+        "design_mle": -3.369368412763035,
+        "design_se": 0.374397501384342
+      },
+      {
+        "term": "same_sex",
+        "beta": 0.1780273413369926,
+        "lower": -0.24160530785618284,
+        "upper": 0.597659990530168,
+        "odds_ratio": 1.194857989803155,
+        "or_lower": 0.785366094214377,
+        "or_upper": 1.8178600098907878,
+        "probability_positive": 0.7971604690482157,
+        "design_mle": 0.1768101497827721,
+        "design_se": 0.21632483006017805
+      },
+      {
+        "term": "no_linked_partner",
+        "beta": -0.04501633485822154,
+        "lower": -0.13896881268604883,
+        "upper": 0.04893614296960573,
+        "odds_ratio": 0.9559818658773166,
+        "or_lower": 0.8702551689562017,
+        "or_upper": 1.0501532889283771,
+        "probability_positive": 0.17383630234171082,
+        "design_mle": -0.0714876736427584,
+        "design_se": 0.04852518191205765
+      },
+      {
+        "term": "female_recorded",
+        "beta": 0.46206659166748576,
+        "lower": 0.38219485638569173,
+        "upper": 0.5419383269492798,
+        "odds_ratio": 1.5873510040564047,
+        "or_lower": 1.4654976188822744,
+        "or_upper": 1.7193362702292363,
+        "probability_positive": 1.0,
+        "design_mle": 0.4669579906648488,
+        "design_se": 0.04079105320030896
+      },
+      {
+        "term": "age_basis_0",
+        "beta": 0.33342289203994824,
+        "lower": 0.09971633770374433,
+        "upper": 0.5671294463761521,
+        "odds_ratio": 1.3957374199269206,
+        "or_lower": 1.1048574672144686,
+        "or_upper": 1.7631984244046441,
+        "probability_positive": 0.9974152671086476,
+        "design_mle": -0.1302244666882947,
+        "design_se": 0.17562276073189867
+      },
+      {
+        "term": "age_basis_1",
+        "beta": 1.964860971136659,
+        "lower": 0.39202170121426794,
+        "upper": 3.53770024105905,
+        "odds_ratio": 7.133920700323249,
+        "or_lower": 1.4799698281961522,
+        "or_upper": 34.387744661342744,
+        "probability_positive": 0.9928277652328226,
+        "design_mle": 5.89463447895356,
+        "design_se": 1.3607145125469926
+      },
+      {
+        "term": "age_basis_2",
+        "beta": -5.008270592799818,
+        "lower": -8.070356202024357,
+        "upper": -1.9461849835752796,
+        "odds_ratio": 0.006682449996051199,
+        "or_lower": 0.0003126718868684073,
+        "or_upper": 0.1428178861776544,
+        "probability_positive": 0.0006736088050789739,
+        "design_mle": -13.027157422126672,
+        "design_se": 2.7439939249723935
+      },
+      {
+        "term": "age_basis_3",
+        "beta": 0.9226138589492621,
+        "lower": -1.3929312142216697,
+        "upper": 3.238158932120194,
+        "odds_ratio": 2.515857900612364,
+        "or_lower": 0.2483462805413381,
+        "or_upper": 25.486755679516108,
+        "probability_positive": 0.7825838248866559,
+        "design_mle": 6.452380435045728,
+        "design_se": 1.9768445851339778
+      },
+      {
+        "term": "wave_7",
+        "beta": -0.10437077008388229,
+        "lower": -0.18163475646301178,
+        "upper": -0.027106783704752807,
+        "odds_ratio": 0.9008912119803538,
+        "or_lower": 0.8339058635269107,
+        "or_upper": 0.9732573079542086,
+        "probability_positive": 0.004052868865237258,
+        "design_mle": -0.10130209163202597,
+        "design_se": 0.03947773159211418
+      },
+      {
+        "term": "wave_9",
+        "beta": -0.08501628590502097,
+        "lower": -0.16449433011610043,
+        "upper": -0.0055382416939415285,
+        "odds_ratio": 0.9184973257194412,
+        "or_lower": 0.848322566821167,
+        "or_upper": 0.9944770660941412,
+        "probability_positive": 0.018015473455719258,
+        "design_mle": -0.08245307559923833,
+        "design_se": 0.040604123681824214
+      },
+      {
+        "term": "wave_11",
+        "beta": -0.1994500563888435,
+        "lower": -0.29099373588782357,
+        "upper": -0.10790637688986345,
+        "odds_ratio": 0.819181132655229,
+        "or_lower": 0.7475203605548177,
+        "or_upper": 0.8977116390518615,
+        "probability_positive": 9.75901124129643e-06,
+        "design_mle": -0.20130591701551365,
+        "design_se": 0.04677949040313701
+      },
+      {
+        "term": "wave_13",
+        "beta": -0.30367151803309866,
+        "lower": -0.3979109112431867,
+        "upper": -0.2094321248230106,
+        "odds_ratio": 0.7381032802514037,
+        "or_lower": 0.6717218678625578,
+        "or_upper": 0.8110446873665783,
+        "probability_positive": 1.3439280421972285e-10,
+        "design_mle": -0.3002733360414701,
+        "design_se": 0.04815799283301991
+      }
+    ],
+    "group_counts": [
+      {
+        "wave": 5,
+        "group": "different_sex",
+        "n": 8398,
+        "events": 1311,
+        "zero_kin": 469
+      },
+      {
+        "wave": 5,
+        "group": "no_linked_partner",
+        "n": 3507,
+        "events": 497,
+        "zero_kin": 476
+      },
+      {
+        "wave": 5,
+        "group": "same_sex",
+        "n": 96,
+        "events": 17,
+        "zero_kin": 5
+      },
+      {
+        "wave": 7,
+        "group": "different_sex",
+        "n": 8387,
+        "events": 1248,
+        "zero_kin": 463
+      },
+      {
+        "wave": 7,
+        "group": "no_linked_partner",
+        "n": 3513,
+        "events": 462,
+        "zero_kin": 415
+      },
+      {
+        "wave": 7,
+        "group": "same_sex",
+        "n": 99,
+        "events": 15,
+        "zero_kin": 5
+      },
+      {
+        "wave": 9,
+        "group": "different_sex",
+        "n": 8313,
+        "events": 1229,
+        "zero_kin": 685
+      },
+      {
+        "wave": 9,
+        "group": "no_linked_partner",
+        "n": 3572,
+        "events": 494,
+        "zero_kin": 434
+      },
+      {
+        "wave": 9,
+        "group": "same_sex",
+        "n": 108,
+        "events": 14,
+        "zero_kin": 14
+      },
+      {
+        "wave": 11,
+        "group": "different_sex",
+        "n": 8285,
+        "events": 1060,
+        "zero_kin": 770
+      },
+      {
+        "wave": 11,
+        "group": "no_linked_partner",
+        "n": 3598,
+        "events": 442,
+        "zero_kin": 469
+      },
+      {
+        "wave": 11,
+        "group": "same_sex",
+        "n": 107,
+        "events": 18,
+        "zero_kin": 16
+      },
+      {
+        "wave": 13,
+        "group": "different_sex",
+        "n": 8171,
+        "events": 981,
+        "zero_kin": 860
+      },
+      {
+        "wave": 13,
+        "group": "no_linked_partner",
+        "n": 3707,
+        "events": 414,
+        "zero_kin": 489
+      },
+      {
+        "wave": 13,
+        "group": "same_sex",
+        "n": 114,
+        "events": 20,
+        "zero_kin": 17
+      }
+    ],
+    "diagnostics": {
+      "max_gradient": 3.4841036722355057e-09,
+      "information_condition_scaled": 17736.564671042845,
+      "design_cov_min_eigenvalue": 8.596651251156254e-05,
+      "design_psus": 10952,
+      "design_strata": 1966,
+      "rank": 12,
+      "parameters": 12,
+      "weighted_brier_in_sample": 0.10105947857831706,
+      "weight_kish_personwaves_not_independent_n": 38717.32941773292
+    },
+    "prior_sensitivity_same_sex": {
+      "mean": 0.17805239822772023,
+      "sd": 0.21576100096813952
+    },
+    "standardized_wave13": {
+      "different_sex": {
+        "lower": 0.09736207637247159,
+        "median": 0.10429795462421068,
+        "upper": 0.11158785885940807
+      },
+      "same_sex": {
+        "lower": 0.08410602373605984,
+        "median": 0.12207399652669593,
+        "upper": 0.17037794231113493
+      },
+      "no_linked_partner": {
+        "lower": 0.09196301876370304,
+        "median": 0.10028532349865887,
+        "upper": 0.10880830957003972
+      }
+    },
+    "risk_difference_same_minus_different": {
+      "lower": -0.0199337050010364,
+      "median": 0.01773726126085339,
+      "upper": 0.06679325582311921,
+      "probability_positive": 0.7971604690482157
+    }
+  },
+  "structure": {
+    "n": 59975,
+    "people": 12002,
+    "events": 8222,
+    "terms": [
+      {
+        "term": "intercept",
+        "beta": -4.063986517525336,
+        "lower": -4.575447351089606,
+        "upper": -3.5525256839610666,
+        "odds_ratio": 0.017180392479876946,
+        "or_lower": 0.01030168967494364,
+        "or_upper": 0.028652181833872522,
+        "probability_positive": 5.4804511483613315e-55,
+        "design_mle": -4.964090392015127,
+        "design_se": 0.40188373701759594
+      },
+      {
+        "term": "same_sex",
+        "beta": 0.14510791731366446,
+        "lower": -0.2871920003234829,
+        "upper": 0.5774078349508118,
+        "odds_ratio": 1.1561643336848801,
+        "or_lower": 0.7503676441749471,
+        "or_upper": 1.7814147196535428,
+        "probability_positive": 0.7446998467970734,
+        "design_mle": 0.13867936815851162,
+        "design_se": 0.2230310721217633
+      },
+      {
+        "term": "no_linked_partner",
+        "beta": 0.06192328641074951,
+        "lower": -0.0321177425383906,
+        "upper": 0.15596431535988964,
+        "odds_ratio": 1.063880727488358,
+        "or_lower": 0.9683925543688633,
+        "or_upper": 1.1687844946916393,
+        "probability_positive": 0.9015793258238936,
+        "design_mle": 0.04224364801245309,
+        "design_se": 0.0485270507334476
+      },
+      {
+        "term": "female_recorded",
+        "beta": 0.44382258983508294,
+        "lower": 0.3622209729423619,
+        "upper": 0.525424206727804,
+        "odds_ratio": 1.5586539400390909,
+        "or_lower": 1.4365163381330655,
+        "or_upper": 1.6911761045173332,
+        "probability_positive": 1.0,
+        "design_mle": 0.44968253143816656,
+        "design_se": 0.0416875155053568
+      },
+      {
+        "term": "age_basis_0",
+        "beta": 0.06791810648081764,
+        "lower": -0.17478323059447212,
+        "upper": 0.3106194435561074,
+        "odds_ratio": 1.0702776560859828,
+        "or_lower": 0.8396390090926035,
+        "or_upper": 1.3642699406675245,
+        "probability_positive": 0.7083225816538433,
+        "design_mle": -0.3472095134662321,
+        "design_se": 0.18740180850125496
+      },
+      {
+        "term": "age_basis_1",
+        "beta": 3.372641561445562,
+        "lower": 1.756992912295519,
+        "upper": 4.988290210595604,
+        "odds_ratio": 29.155441315911446,
+        "or_lower": 5.7949851387636,
+        "or_upper": 146.6854078088141,
+        "probability_positive": 0.9999785676001538,
+        "design_mle": 6.67015736247522,
+        "design_se": 1.4353532465881291
+      },
+      {
+        "term": "age_basis_2",
+        "beta": -4.804301010528434,
+        "lower": -7.9186824044762885,
+        "upper": -1.6899196165805792,
+        "odds_ratio": 0.008194426831078598,
+        "or_lower": 0.00036388145935608364,
+        "or_upper": 0.1845343568994296,
+        "probability_positive": 0.0012492154401289753,
+        "design_mle": -11.298017909671554,
+        "design_se": 2.885775057622967
+      },
+      {
+        "term": "age_basis_3",
+        "beta": -2.8999399731414996,
+        "lower": -5.271469335673292,
+        "upper": -0.5284106106097077,
+        "odds_ratio": 0.055026523026584256,
+        "or_lower": 0.005136058432199597,
+        "or_upper": 0.5895412360210346,
+        "probability_positive": 0.008271370205934601,
+        "design_mle": 1.2368174363895446,
+        "design_se": 2.0758445112095885
+      },
+      {
+        "term": "wave_7",
+        "beta": -0.11887721875362356,
+        "lower": -0.19806817903177254,
+        "upper": -0.039686258475474565,
+        "odds_ratio": 0.8879168136024996,
+        "or_lower": 0.820313923022201,
+        "or_upper": 0.9610909259877074,
+        "probability_positive": 0.0016292006822085172,
+        "design_mle": -0.11468343265409414,
+        "design_se": 0.04046104860418541
+      },
+      {
+        "term": "wave_9",
+        "beta": -0.10623113777959414,
+        "lower": -0.18801033170675086,
+        "upper": -0.02445194385243743,
+        "odds_ratio": 0.8992167810837385,
+        "or_lower": 0.8286061462727408,
+        "or_upper": 0.9758445831229056,
+        "probability_positive": 0.0054476482851653265,
+        "design_mle": -0.10291429968496826,
+        "design_se": 0.041780867000005384
+      },
+      {
+        "term": "wave_11",
+        "beta": -0.2293604636661155,
+        "lower": -0.3238384572402452,
+        "upper": -0.13488247009198584,
+        "odds_ratio": 0.7950418981300632,
+        "or_lower": 0.72336708765749,
+        "or_upper": 0.873818605473443,
+        "probability_positive": 9.765670229039236e-07,
+        "design_mle": -0.23045503856026334,
+        "design_se": 0.04827691186511769
+      },
+      {
+        "term": "wave_13",
+        "beta": -0.3464814781029002,
+        "lower": -0.4442532103661037,
+        "upper": -0.24870974583969668,
+        "odds_ratio": 0.7071719173314553,
+        "or_lower": 0.6413030156954684,
+        "or_upper": 0.779806282557265,
+        "probability_positive": 1.8814990283653684e-12,
+        "design_mle": -0.3429411301433203,
+        "design_se": 0.049954388964050016
+      },
+      {
+        "term": "parent_presence",
+        "beta": 1.340780822547834,
+        "lower": 1.2247401600643844,
+        "upper": 1.4568214850312835,
+        "odds_ratio": 3.8220266651541324,
+        "or_lower": 3.403281659404276,
+        "or_upper": 4.292294699965045,
+        "probability_positive": 1.0,
+        "design_mle": 1.3296647961002022,
+        "design_se": 0.060186934286556484
+      },
+      {
+        "term": "log_size",
+        "beta": -0.010884085102215835,
+        "lower": -0.11897644057482964,
+        "upper": 0.09720827037039798,
+        "odds_ratio": 0.9891749322413793,
+        "or_lower": 0.8878287172497871,
+        "or_upper": 1.10208988238826,
+        "probability_positive": 0.4217740022556945,
+        "design_mle": 0.0017770280949154114,
+        "design_se": 0.055470340146887426
+      },
+      {
+        "term": "zero_kin",
+        "beta": 0.2695136733860035,
+        "lower": 0.09343870647042854,
+        "upper": 0.4455886403015785,
+        "odds_ratio": 1.309327535044545,
+        "or_lower": 1.097943304458428,
+        "or_upper": 1.5614090336581081,
+        "probability_positive": 0.9986506530708004,
+        "design_mle": 0.2656928593857204,
+        "design_se": 0.09008154269797353
+      },
+      {
+        "term": "desc_fraction",
+        "beta": 0.11185990336817575,
+        "lower": -0.042216478400041835,
+        "upper": 0.26593628513639334,
+        "odds_ratio": 1.1183561717366672,
+        "or_lower": 0.9586622284426248,
+        "or_upper": 1.3046519303189053,
+        "probability_positive": 0.9226269545695901,
+        "design_mle": 0.10470931604727311,
+        "design_se": 0.07876172111998588
+      },
+      {
+        "term": "entropy",
+        "beta": -0.006620289891070996,
+        "lower": -0.163403937076632,
+        "upper": 0.15016335729449,
+        "odds_ratio": 0.9934015759487084,
+        "or_lower": 0.8492480763361201,
+        "or_upper": 1.1620240523297904,
+        "probability_positive": 0.4670202911391746,
+        "design_mle": -0.028026680548171666,
+        "design_se": 0.08038588903900003
+      }
+    ],
+    "group_counts": [
+      {
+        "wave": 5,
+        "group": "different_sex",
+        "n": 8398,
+        "events": 1311,
+        "zero_kin": 469
+      },
+      {
+        "wave": 5,
+        "group": "no_linked_partner",
+        "n": 3507,
+        "events": 497,
+        "zero_kin": 476
+      },
+      {
+        "wave": 5,
+        "group": "same_sex",
+        "n": 96,
+        "events": 17,
+        "zero_kin": 5
+      },
+      {
+        "wave": 7,
+        "group": "different_sex",
+        "n": 8387,
+        "events": 1248,
+        "zero_kin": 463
+      },
+      {
+        "wave": 7,
+        "group": "no_linked_partner",
+        "n": 3513,
+        "events": 462,
+        "zero_kin": 415
+      },
+      {
+        "wave": 7,
+        "group": "same_sex",
+        "n": 99,
+        "events": 15,
+        "zero_kin": 5
+      },
+      {
+        "wave": 9,
+        "group": "different_sex",
+        "n": 8313,
+        "events": 1229,
+        "zero_kin": 685
+      },
+      {
+        "wave": 9,
+        "group": "no_linked_partner",
+        "n": 3572,
+        "events": 494,
+        "zero_kin": 434
+      },
+      {
+        "wave": 9,
+        "group": "same_sex",
+        "n": 108,
+        "events": 14,
+        "zero_kin": 14
+      },
+      {
+        "wave": 11,
+        "group": "different_sex",
+        "n": 8285,
+        "events": 1060,
+        "zero_kin": 770
+      },
+      {
+        "wave": 11,
+        "group": "no_linked_partner",
+        "n": 3598,
+        "events": 442,
+        "zero_kin": 469
+      },
+      {
+        "wave": 11,
+        "group": "same_sex",
+        "n": 107,
+        "events": 18,
+        "zero_kin": 16
+      },
+      {
+        "wave": 13,
+        "group": "different_sex",
+        "n": 8171,
+        "events": 981,
+        "zero_kin": 860
+      },
+      {
+        "wave": 13,
+        "group": "no_linked_partner",
+        "n": 3707,
+        "events": 414,
+        "zero_kin": 489
+      },
+      {
+        "wave": 13,
+        "group": "same_sex",
+        "n": 114,
+        "events": 20,
+        "zero_kin": 17
+      }
+    ],
+    "diagnostics": {
+      "max_gradient": 1.1654179843390011e-08,
+      "information_condition_scaled": 31576.360676816003,
+      "design_cov_min_eigenvalue": 5.592173258325176e-05,
+      "design_psus": 10952,
+      "design_strata": 1966,
+      "rank": 17,
+      "parameters": 17,
+      "weighted_brier_in_sample": 0.09678292112742476,
+      "weight_kish_personwaves_not_independent_n": 38717.32941773292
+    },
+    "prior_sensitivity_same_sex": {
+      "mean": 0.14028043117313338,
+      "sd": 0.2224052887258648
+    },
+    "standardized_wave13": {
+      "different_sex": {
+        "lower": 0.09476451798530118,
+        "median": 0.10135550247914091,
+        "upper": 0.1080818526897602
+      },
+      "same_sex": {
+        "lower": 0.07878521271248994,
+        "median": 0.11478070778953789,
+        "upper": 0.16391068063402867
+      },
+      "no_linked_partner": {
+        "lower": 0.0985051979197946,
+        "median": 0.10674336148117618,
+        "upper": 0.11538471593393664
+      }
+    },
+    "risk_difference_same_minus_different": {
+      "lower": -0.02269216497037967,
+      "median": 0.013140001798989276,
+      "upper": 0.06235108185434423,
+      "probability_positive": 0.7446998467970734
+    }
+  },
+  "primary": {
+    "n": 59975,
+    "people": 12002,
+    "events": 8222,
+    "terms": [
+      {
+        "term": "intercept",
+        "beta": -4.389965032837154,
+        "lower": -4.997276771459857,
+        "upper": -3.7826532942144495,
+        "odds_ratio": 0.012401162846342758,
+        "or_lower": 0.0067563209755688485,
+        "or_upper": 0.022762216374506074,
+        "probability_positive": 7.238344834952941e-46,
+        "design_mle": -5.3291500736111725,
+        "design_se": 0.4412825834684744
+      },
+      {
+        "term": "same_sex",
+        "beta": 0.14289071097345918,
+        "lower": -0.28922931225138976,
+        "upper": 0.5750107341983082,
+        "odds_ratio": 1.1536037185489711,
+        "or_lower": 0.7488404674190945,
+        "or_upper": 1.7771496030879173,
+        "probability_positive": 0.7415464531399023,
+        "design_mle": 0.1364831710381873,
+        "design_se": 0.22293798078870433
+      },
+      {
+        "term": "no_linked_partner",
+        "beta": 0.058951951910447775,
+        "lower": -0.03508710949306669,
+        "upper": 0.15299101331396225,
+        "odds_ratio": 1.0607242737408404,
+        "or_lower": 0.9655213065226852,
+        "or_upper": 1.165314506580076,
+        "probability_positive": 0.8904079087093116,
+        "design_mle": 0.03847216353972352,
+        "design_se": 0.04857265098231639
+      },
+      {
+        "term": "female_recorded",
+        "beta": 0.4436446347126459,
+        "lower": 0.3620101440720058,
+        "upper": 0.525279125353286,
+        "odds_ratio": 1.5583765942646368,
+        "or_lower": 1.436213510939728,
+        "or_upper": 1.6909307641611264,
+        "probability_positive": 1.0,
+        "design_mle": 0.44920872844694915,
+        "design_se": 0.04170550165853994
+      },
+      {
+        "term": "age_basis_0",
+        "beta": 0.07823587007476362,
+        "lower": -0.16613933177351656,
+        "upper": 0.32261107192304384,
+        "odds_ratio": 1.08137769322874,
+        "or_lower": 0.8469282219569573,
+        "or_upper": 1.3807282424839793,
+        "probability_positive": 0.7348300302165898,
+        "design_mle": -0.3350539485710295,
+        "design_se": 0.18836766566547522
+      },
+      {
+        "term": "age_basis_1",
+        "beta": 3.318579751795369,
+        "lower": 1.7001516622320973,
+        "upper": 4.93700784135864,
+        "odds_ratio": 27.621093879009578,
+        "or_lower": 5.474777645764512,
+        "or_upper": 139.3526598588505,
+        "probability_positive": 0.9999707736258742,
+        "design_mle": 6.592452703242077,
+        "design_se": 1.43844494844523
+      },
+      {
+        "term": "age_basis_2",
+        "beta": -4.717488247678375,
+        "lower": -7.832952516812021,
+        "upper": -1.6020239785447288,
+        "odds_ratio": 0.008937599414900405,
+        "or_lower": 0.0003964532157909901,
+        "or_upper": 0.20148829702857327,
+        "probability_positive": 0.0014993806540590498,
+        "design_mle": -11.149638965244394,
+        "design_se": 2.8894339399079882
+      },
+      {
+        "term": "age_basis_3",
+        "beta": -2.938458428611739,
+        "lower": -5.311589726693562,
+        "upper": -0.5653271305299161,
+        "odds_ratio": 0.052947287881662156,
+        "or_lower": 0.004934076646246395,
+        "or_upper": 0.5681742492095879,
+        "probability_positive": 0.007613994899130518,
+        "design_mle": 1.1357690958853512,
+        "design_se": 2.077205887807014
+      },
+      {
+        "term": "wave_7",
+        "beta": -0.11766907917764691,
+        "lower": -0.19681060570864173,
+        "upper": -0.03852755264665207,
+        "odds_ratio": 0.8889901893084646,
+        "or_lower": 0.8213461768597892,
+        "or_upper": 0.9622051930748944,
+        "probability_positive": 0.0017832119205544337,
+        "design_mle": -0.11363426424963946,
+        "design_se": 0.040434035197848266
+      },
+      {
+        "term": "wave_9",
+        "beta": -0.10219074507239778,
+        "lower": -0.1837791430462013,
+        "upper": -0.02060234709859428,
+        "odds_ratio": 0.9028573196583922,
+        "or_lower": 0.8321195629255514,
+        "or_upper": 0.9796084312629804,
+        "probability_positive": 0.007045588134613614,
+        "design_mle": -0.09854021672321238,
+        "design_se": 0.041684721825525316
+      },
+      {
+        "term": "wave_11",
+        "beta": -0.22311699362445747,
+        "lower": -0.3172156354400134,
+        "upper": -0.12901835180890153,
+        "odds_ratio": 0.8000212464339287,
+        "or_lower": 0.7281737181348237,
+        "or_upper": 0.8789578349313515,
+        "probability_positive": 1.681133428122421e-06,
+        "design_mle": -0.2234924891971818,
+        "design_se": 0.048081957696431615
+      },
+      {
+        "term": "wave_13",
+        "beta": -0.3382107630994611,
+        "lower": -0.4356465354366543,
+        "upper": -0.2407749907622678,
+        "odds_ratio": 0.713044988488225,
+        "or_lower": 0.6468463227856519,
+        "or_upper": 0.7860184679084191,
+        "probability_positive": 5.109444857379944e-12,
+        "design_mle": -0.33361338016202907,
+        "design_se": 0.049789096290524186
+      },
+      {
+        "term": "parent_presence",
+        "beta": 1.3362753397127243,
+        "lower": 1.2201317037936488,
+        "upper": 1.4524189756317998,
+        "odds_ratio": 3.80484532380242,
+        "or_lower": 3.3876338684738347,
+        "or_upper": 4.273439368045731,
+        "probability_positive": 1.0,
+        "design_mle": 1.3274185568144565,
+        "design_se": 0.06018709509336146
+      },
+      {
+        "term": "log_size",
+        "beta": -0.011221256503425536,
+        "lower": -0.11975726282754409,
+        "upper": 0.09731474982069302,
+        "odds_ratio": 0.9888414669640706,
+        "or_lower": 0.887135751407542,
+        "or_upper": 1.1022072385610118,
+        "probability_positive": 0.4197084764813557,
+        "design_mle": 0.0007649282242058313,
+        "design_se": 0.05566578887272468
+      },
+      {
+        "term": "zero_kin",
+        "beta": 0.43919404159122166,
+        "lower": 0.16556510209098874,
+        "upper": 0.7128229810914546,
+        "odds_ratio": 1.551456305231957,
+        "or_lower": 1.1800597845782688,
+        "or_upper": 2.0397412898061074,
+        "probability_positive": 0.9991722311642947,
+        "design_mle": 0.46580687792041664,
+        "design_se": 0.14138930882523443
+      },
+      {
+        "term": "desc_fraction",
+        "beta": 0.10868772127624204,
+        "lower": -0.04782054469743946,
+        "upper": 0.26519598724992355,
+        "odds_ratio": 1.1148141632344426,
+        "or_lower": 0.9533048473380218,
+        "or_upper": 1.3036864566654573,
+        "probability_positive": 0.9132635308210468,
+        "design_mle": 0.10401233523243361,
+        "design_se": 0.08000974136043568
+      },
+      {
+        "term": "entropy",
+        "beta": -0.011303730947034296,
+        "lower": -0.16859989972155232,
+        "upper": 0.14599243782748372,
+        "odds_ratio": 0.9887599161772396,
+        "or_lower": 0.8448468592370373,
+        "or_upper": 1.1571874371666748,
+        "probability_positive": 0.44399385137116965,
+        "design_mle": -0.034331843813022414,
+        "design_se": 0.08068002943936754
+      },
+      {
+        "term": "previous_zero",
+        "beta": 0.27468003988349654,
+        "lower": 0.03127772181100033,
+        "upper": 0.5180823579559928,
+        "odds_ratio": 1.316109504941893,
+        "or_lower": 1.0317720096912966,
+        "or_upper": 1.6788052134857268,
+        "probability_positive": 0.9865119758902821,
+        "design_mle": 0.2884213452974413,
+        "design_se": 0.12558540005589566
+      },
+      {
+        "term": "both_positive",
+        "beta": 0.3479751988828941,
+        "lower": 0.02034291956128842,
+        "upper": 0.6756074782044997,
+        "odds_ratio": 1.4161971260337038,
+        "or_lower": 1.0205512470142502,
+        "or_upper": 1.9652264456623785,
+        "probability_positive": 0.981314958407218,
+        "design_mle": 0.3932754216768206,
+        "design_se": 0.1697666675970294
+      },
+      {
+        "term": "transformation",
+        "beta": 0.02113605233608684,
+        "lower": -0.17061342356162848,
+        "upper": 0.21288552823380216,
+        "odds_ratio": 1.0213610007352776,
+        "or_lower": 0.8431474514179849,
+        "or_upper": 1.237243013744009,
+        "probability_positive": 0.5855239634913202,
+        "design_mle": 0.00923640962098576,
+        "design_se": 0.09818695752054286
+      }
+    ],
+    "group_counts": [
+      {
+        "wave": 5,
+        "group": "different_sex",
+        "n": 8398,
+        "events": 1311,
+        "zero_kin": 469
+      },
+      {
+        "wave": 5,
+        "group": "no_linked_partner",
+        "n": 3507,
+        "events": 497,
+        "zero_kin": 476
+      },
+      {
+        "wave": 5,
+        "group": "same_sex",
+        "n": 96,
+        "events": 17,
+        "zero_kin": 5
+      },
+      {
+        "wave": 7,
+        "group": "different_sex",
+        "n": 8387,
+        "events": 1248,
+        "zero_kin": 463
+      },
+      {
+        "wave": 7,
+        "group": "no_linked_partner",
+        "n": 3513,
+        "events": 462,
+        "zero_kin": 415
+      },
+      {
+        "wave": 7,
+        "group": "same_sex",
+        "n": 99,
+        "events": 15,
+        "zero_kin": 5
+      },
+      {
+        "wave": 9,
+        "group": "different_sex",
+        "n": 8313,
+        "events": 1229,
+        "zero_kin": 685
+      },
+      {
+        "wave": 9,
+        "group": "no_linked_partner",
+        "n": 3572,
+        "events": 494,
+        "zero_kin": 434
+      },
+      {
+        "wave": 9,
+        "group": "same_sex",
+        "n": 108,
+        "events": 14,
+        "zero_kin": 14
+      },
+      {
+        "wave": 11,
+        "group": "different_sex",
+        "n": 8285,
+        "events": 1060,
+        "zero_kin": 770
+      },
+      {
+        "wave": 11,
+        "group": "no_linked_partner",
+        "n": 3598,
+        "events": 442,
+        "zero_kin": 469
+      },
+      {
+        "wave": 11,
+        "group": "same_sex",
+        "n": 107,
+        "events": 18,
+        "zero_kin": 16
+      },
+      {
+        "wave": 13,
+        "group": "different_sex",
+        "n": 8171,
+        "events": 981,
+        "zero_kin": 860
+      },
+      {
+        "wave": 13,
+        "group": "no_linked_partner",
+        "n": 3707,
+        "events": 414,
+        "zero_kin": 489
+      },
+      {
+        "wave": 13,
+        "group": "same_sex",
+        "n": 114,
+        "events": 20,
+        "zero_kin": 17
+      }
+    ],
+    "diagnostics": {
+      "max_gradient": 7.665384771371464e-09,
+      "information_condition_scaled": 34667.89452213955,
+      "design_cov_min_eigenvalue": 5.1325042610019605e-05,
+      "design_psus": 10952,
+      "design_strata": 1966,
+      "rank": 20,
+      "parameters": 20,
+      "weighted_brier_in_sample": 0.09676681919421762,
+      "weight_kish_personwaves_not_independent_n": 38717.32941773292
+    },
+    "prior_sensitivity_same_sex": {
+      "mean": 0.1381558099425071,
+      "sd": 0.22231254317322618
+    },
+    "standardized_wave13": {
+      "different_sex": {
+        "lower": 0.09470182329080401,
+        "median": 0.1013154466430761,
+        "upper": 0.10789776622672438
+      },
+      "same_sex": {
+        "lower": 0.0785795358091935,
+        "median": 0.11335724359003896,
+        "upper": 0.163641754812311
+      },
+      "no_linked_partner": {
+        "lower": 0.09793680364185967,
+        "median": 0.1063268749869987,
+        "upper": 0.11552791479181605
+      }
+    },
+    "risk_difference_same_minus_different": {
+      "lower": -0.022942478777166,
+      "median": 0.012079876215397176,
+      "upper": 0.06212751912147382,
+      "probability_positive": 0.7415464531399023
+    }
+  },
+  "without_first_transition": {
+    "n": 47974,
+    "people": 12002,
+    "events": 6397,
+    "terms": [
+      {
+        "term": "intercept",
+        "beta": -4.269279560350469,
+        "lower": -4.9419762308465165,
+        "upper": -3.596582889854422,
+        "odds_ratio": 0.013991859813670085,
+        "or_lower": 0.0071404731962182765,
+        "or_upper": 0.027417250323001047,
+        "probability_positive": 8.008019341902949e-36,
+        "design_mle": -5.320472742283709,
+        "design_se": 0.5461734718960389
+      },
+      {
+        "term": "same_sex",
+        "beta": 0.06710330217577631,
+        "lower": -0.4075769768179358,
+        "upper": 0.5417835811694884,
+        "odds_ratio": 1.0694059444296473,
+        "or_lower": 0.6652602398106413,
+        "or_upper": 1.7190702307821477,
+        "probability_positive": 0.6091390921343636,
+        "design_mle": 0.0650473592467917,
+        "design_se": 0.24542292932724272
+      },
+      {
+        "term": "no_linked_partner",
+        "beta": 0.062250449273822284,
+        "lower": -0.038907474480002674,
+        "upper": 0.16340837302764724,
+        "odds_ratio": 1.0642288466958643,
+        "or_lower": 0.9618396997477257,
+        "or_upper": 1.1775174578847876,
+        "probability_positive": 0.886118743073979,
+        "design_mle": 0.04457990200749168,
+        "design_se": 0.05219869129413325
+      },
+      {
+        "term": "female_recorded",
+        "beta": 0.46502473923532683,
+        "lower": 0.3767011764272869,
+        "upper": 0.5533483020433668,
+        "odds_ratio": 1.5920535745879478,
+        "or_lower": 1.45746871828251,
+        "or_upper": 1.7390661992012366,
+        "probability_positive": 1.0,
+        "design_mle": 0.47540278130332064,
+        "design_se": 0.04529768788376019
+      },
+      {
+        "term": "age_basis_0",
+        "beta": 0.19145267268999078,
+        "lower": -0.09892563996789377,
+        "upper": 0.48183098534787533,
+        "odds_ratio": 1.2110075180554885,
+        "or_lower": 0.9058100615845726,
+        "or_upper": 1.6190361213491427,
+        "probability_positive": 0.9018682048925382,
+        "design_mle": -0.29258382116320447,
+        "design_se": 0.24807230488923138
+      },
+      {
+        "term": "age_basis_1",
+        "beta": 2.7166051850795156,
+        "lower": 0.9447888427125521,
+        "upper": 4.488421527446479,
+        "odds_ratio": 15.128875236444578,
+        "or_lower": 2.5722701676476865,
+        "or_upper": 88.98088109042486,
+        "probability_positive": 0.9986726822068244,
+        "design_mle": 6.2728817267491115,
+        "design_se": 1.7987922298514332
+      },
+      {
+        "term": "age_basis_2",
+        "beta": -3.733975957324219,
+        "lower": -7.035502957424688,
+        "upper": -0.43244895722374954,
+        "odds_ratio": 0.02389763073646194,
+        "or_lower": 0.0008800754131303988,
+        "or_upper": 0.6489179748641296,
+        "probability_positive": 0.013320784813537996,
+        "design_mle": -10.481780214139023,
+        "design_se": 3.527605540076496
+      },
+      {
+        "term": "age_basis_3",
+        "beta": -3.3381905068777087,
+        "lower": -5.794006490173799,
+        "upper": -0.8823745235816185,
+        "odds_ratio": 0.035501138702880776,
+        "or_lower": 0.0030457549114462704,
+        "or_upper": 0.41379916829969543,
+        "probability_positive": 0.0038582635689283547,
+        "design_mle": 0.6428168511560814,
+        "design_se": 2.4158391171665494
+      },
+      {
+        "term": "wave_9",
+        "beta": 0.013405834483011025,
+        "lower": -0.059660050170345216,
+        "upper": 0.08647171913636727,
+        "odds_ratio": 1.013496095572851,
+        "or_lower": 0.9420847407011093,
+        "or_upper": 1.0903205320754685,
+        "probability_positive": 0.6404316870259285,
+        "design_mle": 0.014526651464279656,
+        "design_se": 0.03730884847228914
+      },
+      {
+        "term": "wave_11",
+        "beta": -0.11209933408002803,
+        "lower": -0.19705535694218604,
+        "upper": -0.02714331121787003,
+        "odds_ratio": 0.8939554528472714,
+        "or_lower": 0.8211451759684473,
+        "or_upper": 0.9732217579344068,
+        "probability_positive": 0.004851793529359297,
+        "design_mle": -0.11166958671682896,
+        "design_se": 0.04338388534798287
+      },
+      {
+        "term": "wave_13",
+        "beta": -0.22820701687378353,
+        "lower": -0.3175724821075881,
+        "upper": -0.13884155163997897,
+        "odds_ratio": 0.7959594657382073,
+        "or_lower": 0.7279139181272322,
+        "or_upper": 0.8703659255867036,
+        "probability_positive": 2.791220080091896e-07,
+        "design_mle": -0.222743328504296,
+        "design_se": 0.04569210940850149
+      },
+      {
+        "term": "parent_presence",
+        "beta": 1.3496438426317057,
+        "lower": 1.2253781795631247,
+        "upper": 1.4739095057002867,
+        "odds_ratio": 3.8560519247960214,
+        "or_lower": 3.405453712295048,
+        "or_upper": 4.366271781360463,
+        "probability_positive": 1.0,
+        "design_mle": 1.3425172363893068,
+        "design_se": 0.06455262404099822
+      },
+      {
+        "term": "log_size",
+        "beta": -0.01878795030799152,
+        "lower": -0.1325479333378058,
+        "upper": 0.09497203272182274,
+        "odds_ratio": 0.9813874430853342,
+        "or_lower": 0.8758609501612009,
+        "or_upper": 1.099628101091057,
+        "probability_positive": 0.3730816666111227,
+        "design_mle": -0.007372319790577465,
+        "design_se": 0.05841942659285657
+      },
+      {
+        "term": "zero_kin",
+        "beta": 0.3750416738873241,
+        "lower": 0.06881521291135301,
+        "upper": 0.6812681348632952,
+        "odds_ratio": 1.4550520510299405,
+        "or_lower": 1.071238239862234,
+        "or_upper": 1.9763824632312552,
+        "probability_positive": 0.9918125633905612,
+        "design_mle": 0.4002866296324357,
+        "design_se": 0.1586528596445798
+      },
+      {
+        "term": "desc_fraction",
+        "beta": 0.10094166833034102,
+        "lower": -0.0709004301300046,
+        "upper": 0.2727837667906866,
+        "odds_ratio": 1.1062121126818676,
+        "or_lower": 0.9315546422845808,
+        "or_upper": 1.3136161666727553,
+        "probability_positive": 0.8752002026409211,
+        "design_mle": 0.09426350884539683,
+        "design_se": 0.0879051645560155
+      },
+      {
+        "term": "entropy",
+        "beta": -0.010621534356101137,
+        "lower": -0.178029976595922,
+        "upper": 0.15678690788371974,
+        "odds_ratio": 0.9894346749542068,
+        "or_lower": 0.8369173351799621,
+        "or_upper": 1.1697463236213488,
+        "probability_positive": 0.45051679215292895,
+        "design_mle": -0.03160971988999228,
+        "design_se": 0.08588064429975949
+      },
+      {
+        "term": "previous_zero",
+        "beta": 0.2444810315531214,
+        "lower": -0.013169348602118769,
+        "upper": 0.5021314117083615,
+        "odds_ratio": 1.2769584400762701,
+        "or_lower": 0.9869169878553171,
+        "or_upper": 1.6522391221834678,
+        "probability_positive": 0.9685443620450614,
+        "design_mle": 0.2663736346345559,
+        "design_se": 0.1332149505824371
+      },
+      {
+        "term": "both_positive",
+        "beta": 0.28968969780795817,
+        "lower": -0.06294563870563735,
+        "upper": 0.6423250343215536,
+        "odds_ratio": 1.3360128559803761,
+        "or_lower": 0.938994517259081,
+        "or_upper": 1.900895392398074,
+        "probability_positive": 0.9463162115973408,
+        "design_mle": 0.3373125308136788,
+        "design_se": 0.18325830522959297
+      },
+      {
+        "term": "transformation",
+        "beta": 0.05198664183424295,
+        "lower": -0.1600743857843814,
+        "upper": 0.2640476694528673,
+        "odds_ratio": 1.053361671439574,
+        "or_lower": 0.8520804039395651,
+        "or_upper": 1.3021902695190612,
+        "probability_positive": 0.6845615244926133,
+        "design_mle": 0.045187815701507185,
+        "design_se": 0.1085621507693366
+      }
+    ],
+    "group_counts": [
+      {
+        "wave": 7,
+        "group": "different_sex",
+        "n": 8387,
+        "events": 1248,
+        "zero_kin": 463
+      },
+      {
+        "wave": 7,
+        "group": "no_linked_partner",
+        "n": 3513,
+        "events": 462,
+        "zero_kin": 415
+      },
+      {
+        "wave": 7,
+        "group": "same_sex",
+        "n": 99,
+        "events": 15,
+        "zero_kin": 5
+      },
+      {
+        "wave": 9,
+        "group": "different_sex",
+        "n": 8313,
+        "events": 1229,
+        "zero_kin": 685
+      },
+      {
+        "wave": 9,
+        "group": "no_linked_partner",
+        "n": 3572,
+        "events": 494,
+        "zero_kin": 434
+      },
+      {
+        "wave": 9,
+        "group": "same_sex",
+        "n": 108,
+        "events": 14,
+        "zero_kin": 14
+      },
+      {
+        "wave": 11,
+        "group": "different_sex",
+        "n": 8285,
+        "events": 1060,
+        "zero_kin": 770
+      },
+      {
+        "wave": 11,
+        "group": "no_linked_partner",
+        "n": 3598,
+        "events": 442,
+        "zero_kin": 469
+      },
+      {
+        "wave": 11,
+        "group": "same_sex",
+        "n": 107,
+        "events": 18,
+        "zero_kin": 16
+      },
+      {
+        "wave": 13,
+        "group": "different_sex",
+        "n": 8171,
+        "events": 981,
+        "zero_kin": 860
+      },
+      {
+        "wave": 13,
+        "group": "no_linked_partner",
+        "n": 3707,
+        "events": 414,
+        "zero_kin": 489
+      },
+      {
+        "wave": 13,
+        "group": "same_sex",
+        "n": 114,
+        "events": 20,
+        "zero_kin": 17
+      }
+    ],
+    "diagnostics": {
+      "max_gradient": 1.942985328184932e-09,
+      "information_condition_scaled": 44032.77278351668,
+      "design_cov_min_eigenvalue": 5.8435552721034434e-05,
+      "design_psus": 10952,
+      "design_strata": 1966,
+      "rank": 19,
+      "parameters": 19,
+      "weighted_brier_in_sample": 0.09459166692650219,
+      "weight_kish_personwaves_not_independent_n": 30970.10383954776
+    },
+    "prior_sensitivity_same_sex": {
+      "mean": 0.0664806612709361,
+      "sd": 0.24459988241080716
+    },
+    "standardized_wave13": {
+      "different_sex": {
+        "lower": 0.09466605418730567,
+        "median": 0.10109410694137838,
+        "upper": 0.10805997501552103
+      },
+      "same_sex": {
+        "lower": 0.070417438817409,
+        "median": 0.10696191697082646,
+        "upper": 0.15568309223663962
+      },
+      "no_linked_partner": {
+        "lower": 0.09809677062017638,
+        "median": 0.10669970629273146,
+        "upper": 0.11611438338545764
+      }
+    },
+    "risk_difference_same_minus_different": {
+      "lower": -0.030925879630899735,
+      "median": 0.005949470604309101,
+      "upper": 0.05600188028166097,
+      "probability_positive": 0.6091390921343636
+    }
+  }
+}

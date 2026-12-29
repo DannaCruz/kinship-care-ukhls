@@ -1,0 +1,114 @@
+{
+  "recipient": "parents",
+  "scenarios": [
+    {
+      "group_prior_sd": 0.5,
+      "pareto_k": -0.20188470567695255,
+      "weight_ess": 5954.809353132493,
+      "total_draws": 6000,
+      "terms": [
+        {
+          "term": "same_sex",
+          "or_quantiles": [
+            0.6779231319179767,
+            1.1287689147438227,
+            1.8106017915869974
+          ],
+          "probability_positive": 0.6676342438817368,
+          "raw_or_quantiles": [
+            0.8348122343209803,
+            1.1260439130633815,
+            1.4856349556716708
+          ]
+        },
+        {
+          "term": "no_linked_partner",
+          "or_quantiles": [
+            0.6758064490570505,
+            0.7733805391086013,
+            0.8805166569567028
+          ],
+          "probability_positive": 0.0,
+          "raw_or_quantiles": [
+            0.7123114374675494,
+            0.7731216946539533,
+            0.8372673389687498
+          ]
+        }
+      ]
+    },
+    {
+      "group_prior_sd": 1.5,
+      "pareto_k": null,
+      "weight_ess": 5999.999999999987,
+      "total_draws": 6000,
+      "terms": [
+        {
+          "term": "same_sex",
+          "or_quantiles": [
+            0.6700634256884654,
+            1.1395575561819296,
+            1.8681863821514586
+          ],
+          "probability_positive": 0.6760000000000008,
+          "raw_or_quantiles": [
+            0.8315713050152429,
+            1.1365981932663527,
+            1.5199629797899583
+          ]
+        },
+        {
+          "term": "no_linked_partner",
+          "or_quantiles": [
+            0.6743718971856747,
+            0.7723683041494341,
+            0.880187087299162
+          ],
+          "probability_positive": 0.0,
+          "raw_or_quantiles": [
+            0.7111808343183573,
+            0.7719355189386381,
+            0.8364443151848443
+          ]
+        }
+      ]
+    },
+    {
+      "group_prior_sd": 3.0,
+      "pareto_k": 0.11302123217055249,
+      "weight_ess": 5999.524828898163,
+      "total_draws": 6000,
+      "terms": [
+        {
+          "term": "same_sex",
+          "or_quantiles": [
+            0.6694565660290803,
+            1.1407652609806245,
+            1.8748550979338308
+          ],
+          "probability_positive": 0.6768432449937853,
+          "raw_or_quantiles": [
+            0.8312927383740464,
+            1.1376196184577434,
+            1.524015445364795
+          ]
+        },
+        {
+          "term": "no_linked_partner",
+          "or_quantiles": [
+            0.6743419215095137,
+            0.7721750428297834,
+            0.8801905431007759
+          ],
+          "probability_positive": 0.0,
+          "raw_or_quantiles": [
+            0.7109539489885937,
+            0.7718738293662175,
+            0.8362724303917211
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Importance reweighting changes only the two partnership-coefficient priors. Weight ESS measures overlap, not MCMC effective sample size. Design transform recomputed per scenario; no additional MCMC fits or coverage claims. Sign probabilities are finite-draw estimates; an empirical zero or one is not mathematical certainty."
+}

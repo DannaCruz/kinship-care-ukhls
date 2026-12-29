@@ -1,0 +1,62 @@
+\documentclass[12pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}\usepackage{lmodern,amsmath,booktabs,graphicx,hyperref}
+\begin{document}
+\title{Direct Bernoulli modelling of recipient-specific care: comparison with the Gaussian-summary analysis}
+\author{}\date{}\maketitle
+\section{Scope and model}
+This supplement compares two inferential procedures on the same 59,645 person-wave observations from 12,002 people. Two outcomes are analysed separately: reporting care to a parent or parent-in-law and reporting care to a friend or neighbour among the first two non-residential recipients. Covariates, outcome eligibility, longitudinal weights and partnership definitions are unchanged.
+
+For each outcome, the working mean is $p_{it}=\operatorname{logit}^{-1}(X_{it}\beta)$ and the weighted pseudo-posterior is
+\[
+ \pi_w(\beta\mid y)\propto\pi(\beta)\prod_{it}
+ \{p_{it}^{y_{it}}(1-p_{it})^{1-y_{it}}\}^{\widetilde w_{it}},
+ \qquad \sum_{it}\widetilde w_{it}=n.
+\]
+The priors match the earlier analysis on the original coefficient scales. The intercept has prior $N(\operatorname{logit}(.12),2^2)$, age-basis coefficients $N(0,2.5^2)$ and other coefficients $N(0,1.5^2)$. Four NUTS chains each use 1,500 warm-up iterations and 1,500 retained draws. Whitening changes computation, not the priors.
+
+The Bernoulli product is a working likelihood, not a claim of independent repeated interviews. The model retains the earlier marginal interpretation and does not add person-specific random effects. At the raw posterior mean, we compute likelihood information $H$ and the stratified PSU score covariance $J$, including zero-contribution PSUs and the within-stratum finite-sample factor. All interviews of a person remain in one PSU. With $V=H^{-1}JH^{-1}$, upper triangular roots satisfy $R_1'R_1=V$ and $R_2'R_2=H^{-1}$. Row draws are adjusted as
+\[
+ \beta^{a(s)}=(\beta^{(s)}-\bar\beta)R_2^{-1}R_1+\bar\beta.
+\]
+This follows the scale-and-shape adjustment of Williams and Savitsky (2021), with analytic stratified-PSU score covariance. The correction remains asymptotic. Adjusted samples are not an exact generative posterior for selection and response, and their empirical covariance need not equal $V$ exactly under finite prior information and non-normality. Unlike the previous Gaussian-summary procedure, the prior acts before design adjustment. The two approaches are not algebraically equivalent.
+\section{Comparison}
+\begin{table}[ht]\centering\small
+\begin{tabular}{llccc}\toprule
+Outcome & Contrast & Previous & Raw NUTS & Adjusted NUTS\\\midrule
+Parents/in-laws & Same-sex & 1.16 [0.69, 1.95] & 1.14 [0.83, 1.52] & 1.14 [0.67, 1.87]\\
+Parents/in-laws & No linked partner & 0.78 [0.68, 0.89] & 0.77 [0.71, 0.84] & 0.77 [0.67, 0.88]\\
+Friends/neighbours & Same-sex & 1.17 [0.60, 2.28] & 1.12 [0.55, 2.04] & 1.12 [0.53, 2.11]\\
+Friends/neighbours & No linked partner & 1.71 [1.45, 2.02] & 1.72 [1.54, 1.93] & 1.72 [1.46, 2.03]\\
+\bottomrule\end{tabular}
+\caption{Odds ratios and 95\% intervals. Reference: different-sex co-residential partnership. Raw NUTS intervals do not correct for complex-design dependence. Adjusted NUTS intervals use the transformed samples.}\end{table}
+Both same-sex partnership contrasts retain intervals spanning one. The no-linked-partner category retains lower odds of parental/in-law care and higher odds of friend/neighbour care. Thus direct Bernoulli modelling does not alter the substantive uncertainty about the small group.
+\section{Diagnostics and prior sensitivity}
+For parents, the maximum raw/adjusted $\widehat R$ was 1.0019/1.0018; minimum raw bulk/tail ESS was 8103/4010, with 0 divergences. Minimum adjusted bulk/tail ESS was 8061/3657.
+
+For friends, the maximum raw/adjusted $\widehat R$ was 1.0016/1.0016; minimum raw bulk/tail ESS was 7304/4079, with 0 divergences. Minimum adjusted bulk/tail ESS was 7245/3923.
+
+Partnership-prior standard deviations of 0.5, 1.5 and 3 are examined through exact prior-density importance ratios on raw NUTS samples, recomputing the design adjustment. Importance-weight effective sample sizes describe overlap, not MCMC precision.
+\begin{table}[ht]\centering
+\begin{tabular}{lrrr}\toprule Outcome & Prior SD & Same-sex OR, adjusted & Weight ESS\\\midrule
+parents & 0.5 & 1.13 [0.68, 1.81] & 5955\\
+parents & 1.5 & 1.14 [0.67, 1.87] & 6000\\
+parents & 3 & 1.14 [0.67, 1.87] & 6000\\
+friends & 0.5 & 1.09 [0.58, 1.90] & 5647\\
+friends & 1.5 & 1.12 [0.53, 2.11] & 6000\\
+friends & 3 & 1.13 [0.52, 2.13] & 5994\\
+\bottomrule\end{tabular}\caption{Sensitivity to priors on the two partnership coefficients.}\end{table}
+\section{Design resampling and limitations}
+One thousand stratified Rao--Wu bootstrap refits per outcome examine the penalised mode. Each replicate preserves whole PSUs and renormalises weights. These percentile intervals describe sampling sensitivity of a regularised estimator, not posterior intervals or demonstrated coverage.
+\begin{table}[ht]\centering\small
+\begin{tabular}{llcc}\toprule Outcome & Contrast & Bootstrap mode OR & Event-PSU deletion range\\\midrule
+parents & Same-sex & 1.11 [0.61, 1.77] & 0.92--1.18\\
+parents & No linked partner & 0.77 [0.67, 0.88] & 0.77--0.77\\
+friends & Same-sex & 1.16 [0.42, 2.03] & 0.93--1.11\\
+friends & No linked partner & 1.72 [1.45, 2.02] & 1.72--1.72\\
+\bottomrule\end{tabular}\caption{Additional sensitivity checks. Deletion ranges concern refitted modes, not credible intervals.}\end{table}
+Proper priors keep penalised estimates finite even in a replicate without subgroup target events. They do not increase the number of observed caregivers. The small-group comparison rests on 32 distinct same-sex-partnered people with parent/in-law events and ten with friend/neighbour events. A covariance correction cannot guarantee small-sample coverage. The previous procedure's coverage simulations do not validate the new procedure automatically. No out-of-sample prediction or generative longitudinal calibration is claimed.
+
+Balanced-cohort selection, recipient missingness and the two-recipient reporting limit remain. Partners' recorded sex does not measure all LGBTQ+ identities or chosen family. Associations do not establish causal effects, care substitution or subgroup equivalence.
+\paragraph{Methodological reference.} Williams, M. R., and Savitsky, T. D. (2021). Uncertainty Estimation for Pseudo-Bayesian Inference Under Complex Sampling. \emph{International Statistical Review} 89(1):72--107. \url{https://doi.org/10.1111/insr.12376}.
+\end{document}

@@ -1,0 +1,63 @@
+{
+  "recipient": "friends",
+  "dependence_latent_psu_variance": 0.05,
+  "dependence_latent_person_variance": 0.3,
+  "independent_latent_variance": 0.65,
+  "sampling": "Fixed observed covariates, weights, PSU/strata and eligibility; synthetic Gaussian-copula Bernoulli responses with exact logistic marginal probabilities. Dependence parameters chosen for a stress scenario, not estimated. Not real-world coverage or validation of selection assumptions.",
+  "scenarios": [
+    {
+      "true_same_sex_or": 1.0,
+      "replicates": 200,
+      "successful": 200,
+      "failed": 0,
+      "same_sex_event_people_quantiles": [
+        1.0,
+        3.0,
+        7.0,
+        13.0,
+        15.0
+      ],
+      "terms": {
+        "same_sex": {
+          "coverage_successful": 0.955,
+          "monte_carlo_se": 0.014658615214269054,
+          "coverage_count_over_all_attempts": 0.955,
+          "posterior_mean_bias": -0.0974692564469674
+        },
+        "no_linked_partner": {
+          "coverage_successful": 0.96,
+          "monte_carlo_se": 0.013856406460551024,
+          "coverage_count_over_all_attempts": 0.96,
+          "posterior_mean_bias": -0.011329365593576557
+        }
+      }
+    },
+    {
+      "true_same_sex_or": 1.5,
+      "replicates": 200,
+      "successful": 200,
+      "failed": 0,
+      "same_sex_event_people_quantiles": [
+        2.0,
+        5.0,
+        10.0,
+        17.025000000000006,
+        22.0
+      ],
+      "terms": {
+        "same_sex": {
+          "coverage_successful": 0.94,
+          "monte_carlo_se": 0.01679285562374667,
+          "coverage_count_over_all_attempts": 0.94,
+          "posterior_mean_bias": -0.10898265523064177
+        },
+        "no_linked_partner": {
+          "coverage_successful": 0.94,
+          "monte_carlo_se": 0.01679285562374667,
+          "coverage_count_over_all_attempts": 0.94,
+          "posterior_mean_bias": -0.00346119847930082
+        }
+      }
+    }
+  ]
+}

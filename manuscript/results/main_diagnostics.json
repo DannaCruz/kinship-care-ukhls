@@ -1,0 +1,18 @@
+{
+  "max_rhat": 1.0031188511338183,
+  "min_ess_bulk": 1929.0,
+  "min_ess_tail": 2647.0,
+  "divergences": 0,
+  "max_tree_depth": 8,
+  "bfmi": [
+    0.8510476229760462,
+    0.8527191355242834,
+    0.8207510719981406,
+    0.8463478318618095
+  ],
+  "draws_per_chain": 1500,
+  "tune": 1500,
+  "chains": 4,
+  "train_waves": 6,
+  "independent": false
+}

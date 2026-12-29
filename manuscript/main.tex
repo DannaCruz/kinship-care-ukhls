@@ -1,0 +1,38 @@
+\documentclass[12pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{lmodern,amsmath,amssymb,booktabs,graphicx,longtable,array,setspace}
+\usepackage[authoryear,round]{natbib}
+\usepackage[hidelinks]{hyperref}
+\usepackage{placeins}
+\newif\ifanonymous
+\ifdefined\AnonymousVersion\anonymoustrue\else\anonymousfalse\fi
+\newcommand{\papertitle}{Kinship beyond the household and the relational destinations of care across partnership configurations in the United Kingdom, 2011--2023}
+\hypersetup{pdftitle={\papertitle},pdfauthor={}}
+\ifanonymous\else\hypersetup{pdfauthor={Danna Cruz-Reyes and Juan Sosa}}\fi
+\pagestyle{empty}
+\setlength{\emergencystretch}{3em}
+\doublespacing
+\begin{document}
+\begin{center}
+{\Large\bfseries\papertitle\par}
+\ifanonymous\else
+\vspace{1em}
+Danna Cruz-Reyes\textsuperscript{1,*}\\Juan Sosa\textsuperscript{1}\\
+\textsuperscript{1}Departamento de Estadística, Facultad de Ciencias, Universidad Nacional de Colombia -- Sede Bogotá, Bogotá D.C., Colombia.\\
+\textsuperscript{*}Correspondence: \href{mailto:dlcruzr@unal.edu.co}{dlcruzr@unal.edu.co}.\\
+Juan Sosa: \href{mailto:jcsosam@unal.edu.co}{jcsosam@unal.edu.co}.
+\fi
+\end{center}
+\clearpage
+\input{abstract}
+\clearpage
+\input{body}
+\clearpage
+\bibliographystyle{DemRes}
+\bibliography{references}
+\clearpage
+\appendix
+\input{appendix}
+\end{document}

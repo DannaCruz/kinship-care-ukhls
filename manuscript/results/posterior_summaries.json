@@ -1,0 +1,578 @@
+[
+  {
+    "group": "different_sex",
+    "wave": 3,
+    "outcome": "parent_presence",
+    "lower": 0.6592677663834594,
+    "median": 0.6678875299903371,
+    "upper": 0.6767311717980171
+  },
+  {
+    "group": "different_sex",
+    "wave": 3,
+    "outcome": "siblings",
+    "lower": 1.9216588777847674,
+    "median": 1.966005543895967,
+    "upper": 2.011300114185024
+  },
+  {
+    "group": "different_sex",
+    "wave": 3,
+    "outcome": "children",
+    "lower": 0.8273621672255634,
+    "median": 0.8533308024327149,
+    "upper": 0.8789960098149087
+  },
+  {
+    "group": "different_sex",
+    "wave": 3,
+    "outcome": "grandchildren",
+    "lower": 0.9456367065766235,
+    "median": 0.9901030936810882,
+    "upper": 1.0384143610312528
+  },
+  {
+    "group": "different_sex",
+    "wave": 5,
+    "outcome": "parent_presence",
+    "lower": 0.6556530601516992,
+    "median": 0.6645866122902395,
+    "upper": 0.6733061254094749
+  },
+  {
+    "group": "different_sex",
+    "wave": 5,
+    "outcome": "siblings",
+    "lower": 1.8723558580662742,
+    "median": 1.9242940113819098,
+    "upper": 1.9763185293655257
+  },
+  {
+    "group": "different_sex",
+    "wave": 5,
+    "outcome": "children",
+    "lower": 0.8151783035373846,
+    "median": 0.8407789097814716,
+    "upper": 0.866644764903132
+  },
+  {
+    "group": "different_sex",
+    "wave": 5,
+    "outcome": "grandchildren",
+    "lower": 0.9460928795960702,
+    "median": 0.9893676692278623,
+    "upper": 1.0356758786249647
+  },
+  {
+    "group": "different_sex",
+    "wave": 7,
+    "outcome": "parent_presence",
+    "lower": 0.6501836184807931,
+    "median": 0.6601015993702735,
+    "upper": 0.6700618914873475
+  },
+  {
+    "group": "different_sex",
+    "wave": 7,
+    "outcome": "siblings",
+    "lower": 1.836960595599272,
+    "median": 1.891788698168149,
+    "upper": 1.9490581156108844
+  },
+  {
+    "group": "different_sex",
+    "wave": 7,
+    "outcome": "children",
+    "lower": 0.797718403626042,
+    "median": 0.8232813533878581,
+    "upper": 0.8496100145628201
+  },
+  {
+    "group": "different_sex",
+    "wave": 7,
+    "outcome": "grandchildren",
+    "lower": 0.936455472895715,
+    "median": 0.9805893314522531,
+    "upper": 1.028492028397516
+  },
+  {
+    "group": "different_sex",
+    "wave": 9,
+    "outcome": "parent_presence",
+    "lower": 0.6375862433457592,
+    "median": 0.6475566443235057,
+    "upper": 0.6574782800441431
+  },
+  {
+    "group": "different_sex",
+    "wave": 9,
+    "outcome": "siblings",
+    "lower": 1.7356716315626843,
+    "median": 1.7852942709022326,
+    "upper": 1.8364436341896486
+  },
+  {
+    "group": "different_sex",
+    "wave": 9,
+    "outcome": "children",
+    "lower": 0.7791355305847684,
+    "median": 0.8036698033276175,
+    "upper": 0.8279004592741159
+  },
+  {
+    "group": "different_sex",
+    "wave": 9,
+    "outcome": "grandchildren",
+    "lower": 0.8888903686430063,
+    "median": 0.9322325666213274,
+    "upper": 0.9779312384084341
+  },
+  {
+    "group": "different_sex",
+    "wave": 11,
+    "outcome": "parent_presence",
+    "lower": 0.6281266806876146,
+    "median": 0.6401362581503847,
+    "upper": 0.6518434008484879
+  },
+  {
+    "group": "different_sex",
+    "wave": 11,
+    "outcome": "siblings",
+    "lower": 1.6643704585909265,
+    "median": 1.716112952415282,
+    "upper": 1.768631982533618
+  },
+  {
+    "group": "different_sex",
+    "wave": 11,
+    "outcome": "children",
+    "lower": 0.7459744168652848,
+    "median": 0.7718592188596686,
+    "upper": 0.7985974724251161
+  },
+  {
+    "group": "different_sex",
+    "wave": 11,
+    "outcome": "grandchildren",
+    "lower": 0.8407412132059973,
+    "median": 0.8795176922073881,
+    "upper": 0.9215520841562285
+  },
+  {
+    "group": "different_sex",
+    "wave": 13,
+    "outcome": "parent_presence",
+    "lower": 0.6314185511334308,
+    "median": 0.6437661445327976,
+    "upper": 0.6556660869489459
+  },
+  {
+    "group": "different_sex",
+    "wave": 13,
+    "outcome": "siblings",
+    "lower": 1.5849022015024532,
+    "median": 1.6346263900215634,
+    "upper": 1.6835480577172892
+  },
+  {
+    "group": "different_sex",
+    "wave": 13,
+    "outcome": "children",
+    "lower": 0.73185217762597,
+    "median": 0.7612220915567751,
+    "upper": 0.7904821786766144
+  },
+  {
+    "group": "different_sex",
+    "wave": 13,
+    "outcome": "grandchildren",
+    "lower": 0.8080504571467427,
+    "median": 0.8468878774273366,
+    "upper": 0.8877216675366707
+  },
+  {
+    "group": "same_sex",
+    "wave": 3,
+    "outcome": "parent_presence",
+    "lower": 0.6182686884951921,
+    "median": 0.6780935882924028,
+    "upper": 0.7333564207104345
+  },
+  {
+    "group": "same_sex",
+    "wave": 3,
+    "outcome": "siblings",
+    "lower": 1.5186863088368872,
+    "median": 1.8981026404850119,
+    "upper": 2.308593363010088
+  },
+  {
+    "group": "same_sex",
+    "wave": 3,
+    "outcome": "children",
+    "lower": 0.22245669243079808,
+    "median": 0.37001830398269786,
+    "upper": 0.5433787507688744
+  },
+  {
+    "group": "same_sex",
+    "wave": 3,
+    "outcome": "grandchildren",
+    "lower": 0.16405179542636114,
+    "median": 0.41820546417244564,
+    "upper": 0.7586530872903182
+  },
+  {
+    "group": "same_sex",
+    "wave": 5,
+    "outcome": "parent_presence",
+    "lower": 0.6505405885799284,
+    "median": 0.7020224445952172,
+    "upper": 0.7516079354120148
+  },
+  {
+    "group": "same_sex",
+    "wave": 5,
+    "outcome": "siblings",
+    "lower": 1.6714582708313568,
+    "median": 2.01210311173543,
+    "upper": 2.394859068505376
+  },
+  {
+    "group": "same_sex",
+    "wave": 5,
+    "outcome": "children",
+    "lower": 0.17932112181834722,
+    "median": 0.27628497427168724,
+    "upper": 0.38691176447865233
+  },
+  {
+    "group": "same_sex",
+    "wave": 5,
+    "outcome": "grandchildren",
+    "lower": 0.18965422567715517,
+    "median": 0.3978569269066794,
+    "upper": 0.6510686478591008
+  },
+  {
+    "group": "same_sex",
+    "wave": 7,
+    "outcome": "parent_presence",
+    "lower": 0.6676535234510768,
+    "median": 0.7119243708225065,
+    "upper": 0.7533295466489288
+  },
+  {
+    "group": "same_sex",
+    "wave": 7,
+    "outcome": "siblings",
+    "lower": 1.7016831100601184,
+    "median": 2.00627145847318,
+    "upper": 2.344280357117476
+  },
+  {
+    "group": "same_sex",
+    "wave": 7,
+    "outcome": "children",
+    "lower": 0.17647886388095996,
+    "median": 0.27055555851158275,
+    "upper": 0.37693639518285993
+  },
+  {
+    "group": "same_sex",
+    "wave": 7,
+    "outcome": "grandchildren",
+    "lower": 0.1868702843914212,
+    "median": 0.38611226277786503,
+    "upper": 0.6272561033923798
+  },
+  {
+    "group": "same_sex",
+    "wave": 9,
+    "outcome": "parent_presence",
+    "lower": 0.6703997925626317,
+    "median": 0.7187854183630156,
+    "upper": 0.7653743567071138
+  },
+  {
+    "group": "same_sex",
+    "wave": 9,
+    "outcome": "siblings",
+    "lower": 1.6487007643688147,
+    "median": 1.9360738586022874,
+    "upper": 2.2507094509376975
+  },
+  {
+    "group": "same_sex",
+    "wave": 9,
+    "outcome": "children",
+    "lower": 0.17284862389147912,
+    "median": 0.26313688661619183,
+    "upper": 0.3663526886377339
+  },
+  {
+    "group": "same_sex",
+    "wave": 9,
+    "outcome": "grandchildren",
+    "lower": 0.1812483646798999,
+    "median": 0.37543413963515654,
+    "upper": 0.6042723616299649
+  },
+  {
+    "group": "same_sex",
+    "wave": 11,
+    "outcome": "parent_presence",
+    "lower": 0.6631087794763931,
+    "median": 0.710341505271838,
+    "upper": 0.7543404822568016
+  },
+  {
+    "group": "same_sex",
+    "wave": 11,
+    "outcome": "siblings",
+    "lower": 1.5910640696051348,
+    "median": 1.8775938747069274,
+    "upper": 2.202857976241952
+  },
+  {
+    "group": "same_sex",
+    "wave": 11,
+    "outcome": "children",
+    "lower": 0.17120850559097475,
+    "median": 0.26253293943767547,
+    "upper": 0.3692638715250906
+  },
+  {
+    "group": "same_sex",
+    "wave": 11,
+    "outcome": "grandchildren",
+    "lower": 0.18289843221204558,
+    "median": 0.37823233513339605,
+    "upper": 0.613633168326134
+  },
+  {
+    "group": "same_sex",
+    "wave": 13,
+    "outcome": "parent_presence",
+    "lower": 0.6628055808814792,
+    "median": 0.7096055749088028,
+    "upper": 0.7525810576416965
+  },
+  {
+    "group": "same_sex",
+    "wave": 13,
+    "outcome": "siblings",
+    "lower": 1.5355633753384272,
+    "median": 1.8128843041465377,
+    "upper": 2.123448690234928
+  },
+  {
+    "group": "same_sex",
+    "wave": 13,
+    "outcome": "children",
+    "lower": 0.16542818369215456,
+    "median": 0.25213399209436604,
+    "upper": 0.3474244541357339
+  },
+  {
+    "group": "same_sex",
+    "wave": 13,
+    "outcome": "grandchildren",
+    "lower": 0.17805287345048548,
+    "median": 0.3666400447484127,
+    "upper": 0.5908313169952576
+  },
+  {
+    "group": "no_linked_partner",
+    "wave": 3,
+    "outcome": "parent_presence",
+    "lower": 0.3974782006642331,
+    "median": 0.4167241203952595,
+    "upper": 0.43651919889487534
+  },
+  {
+    "group": "no_linked_partner",
+    "wave": 3,
+    "outcome": "siblings",
+    "lower": 1.6536174021473098,
+    "median": 1.7244717350469774,
+    "upper": 1.7972984615428673
+  },
+  {
+    "group": "no_linked_partner",
+    "wave": 3,
+    "outcome": "children",
+    "lower": 0.7120248279540697,
+    "median": 0.7531536128337852,
+    "upper": 0.7946101505862284
+  },
+  {
+    "group": "no_linked_partner",
+    "wave": 3,
+    "outcome": "grandchildren",
+    "lower": 0.8905963351762755,
+    "median": 0.9665404247256959,
+    "upper": 1.0484821185001427
+  },
+  {
+    "group": "no_linked_partner",
+    "wave": 5,
+    "outcome": "parent_presence",
+    "lower": 0.40837286950239776,
+    "median": 0.42891570811256585,
+    "upper": 0.44945275510895344
+  },
+  {
+    "group": "no_linked_partner",
+    "wave": 5,
+    "outcome": "siblings",
+    "lower": 1.6588202801416516,
+    "median": 1.7289774968736804,
+    "upper": 1.803202054047679
+  },
+  {
+    "group": "no_linked_partner",
+    "wave": 5,
+    "outcome": "children",
+    "lower": 0.6855904285634216,
+    "median": 0.7223464861847961,
+    "upper": 0.7616387063474118
+  },
+  {
+    "group": "no_linked_partner",
+    "wave": 5,
+    "outcome": "grandchildren",
+    "lower": 0.8737064757323675,
+    "median": 0.9411373054967518,
+    "upper": 1.0160023226470414
+  },
+  {
+    "group": "no_linked_partner",
+    "wave": 7,
+    "outcome": "parent_presence",
+    "lower": 0.41874929471770284,
+    "median": 0.43908604475827456,
+    "upper": 0.4591183178667379
+  },
+  {
+    "group": "no_linked_partner",
+    "wave": 7,
+    "outcome": "siblings",
+    "lower": 1.6408644590819916,
+    "median": 1.7118962448718038,
+    "upper": 1.7845470732868545
+  },
+  {
+    "group": "no_linked_partner",
+    "wave": 7,
+    "outcome": "children",
+    "lower": 0.6769352667606654,
+    "median": 0.712572541466294,
+    "upper": 0.7499280879973215
+  },
+  {
+    "group": "no_linked_partner",
+    "wave": 7,
+    "outcome": "grandchildren",
+    "lower": 0.846857731044969,
+    "median": 0.9095328405734591,
+    "upper": 0.9785532805975216
+  },
+  {
+    "group": "no_linked_partner",
+    "wave": 9,
+    "outcome": "parent_presence",
+    "lower": 0.4345828312653177,
+    "median": 0.45504030098885695,
+    "upper": 0.47535019465858014
+  },
+  {
+    "group": "no_linked_partner",
+    "wave": 9,
+    "outcome": "siblings",
+    "lower": 1.6129527059195994,
+    "median": 1.6824884037368677,
+    "upper": 1.752802567532242
+  },
+  {
+    "group": "no_linked_partner",
+    "wave": 9,
+    "outcome": "children",
+    "lower": 0.672596131825854,
+    "median": 0.7094149218294268,
+    "upper": 0.7492925284594147
+  },
+  {
+    "group": "no_linked_partner",
+    "wave": 9,
+    "outcome": "grandchildren",
+    "lower": 0.8459032441678934,
+    "median": 0.9077068616343945,
+    "upper": 0.9746243275101414
+  },
+  {
+    "group": "no_linked_partner",
+    "wave": 11,
+    "outcome": "parent_presence",
+    "lower": 0.4346537675226507,
+    "median": 0.45647420780555203,
+    "upper": 0.47792398770106903
+  },
+  {
+    "group": "no_linked_partner",
+    "wave": 11,
+    "outcome": "siblings",
+    "lower": 1.5634089384558207,
+    "median": 1.6380076263676036,
+    "upper": 1.71515579576623
+  },
+  {
+    "group": "no_linked_partner",
+    "wave": 11,
+    "outcome": "children",
+    "lower": 0.6540730889885833,
+    "median": 0.6913275746077733,
+    "upper": 0.7298542144223129
+  },
+  {
+    "group": "no_linked_partner",
+    "wave": 11,
+    "outcome": "grandchildren",
+    "lower": 0.8136785506492891,
+    "median": 0.8746928684502573,
+    "upper": 0.9401376634419302
+  },
+  {
+    "group": "no_linked_partner",
+    "wave": 13,
+    "outcome": "parent_presence",
+    "lower": 0.4388484489787615,
+    "median": 0.46085441908468905,
+    "upper": 0.4835303306810209
+  },
+  {
+    "group": "no_linked_partner",
+    "wave": 13,
+    "outcome": "siblings",
+    "lower": 1.523527899822125,
+    "median": 1.5997933429985847,
+    "upper": 1.6788473023132162
+  },
+  {
+    "group": "no_linked_partner",
+    "wave": 13,
+    "outcome": "children",
+    "lower": 0.6336607496766179,
+    "median": 0.6734623308032432,
+    "upper": 0.7116847851934607
+  },
+  {
+    "group": "no_linked_partner",
+    "wave": 13,
+    "outcome": "grandchildren",
+    "lower": 0.791638376153912,
+    "median": 0.8572192149075637,
+    "upper": 0.927219489863486
+  }
+]
